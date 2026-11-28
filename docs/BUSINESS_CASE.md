@@ -1,6 +1,7 @@
 # Business Case: AI-Assisted Support Ticket Triage
 
-*Status: first draft (Session 1). The impact estimate is completed in Session 4 with measured results.*
+*Status: complete (Session 4). Accuracy and cost figures are measured; volumes, times and hourly cost are stated
+assumptions to replace with a real team's numbers.*
 
 ## The problem
 
@@ -50,7 +51,20 @@ A human stays in the loop: the agent checks the category and the draft before an
 **Per-category metrics matter here** because the categories are imbalanced: ACCOUNT is 22% of tickets, CANCEL only
 3.5%. A model could ignore small categories completely and still score high overall accuracy.
 
-## Impact estimate (method; numbers come in Session 4)
+## What we measured
+
+| Approach | Clean tickets | Messy tickets | Cost per 1,000 tickets |
+|---|---|---|---|
+| ML model alone | 99.5% | 56.8% | $0 |
+| Claude Haiku 5.5 alone | 99.0% | 93.2% | $0.07 |
+| Claude Opus 5.5 alone | 99.0% | 97.7% | $2.92 |
+| **Pipeline: ML, then Haiku when ML is unsure** | **100%** | **95.5%** | **$0.003 - $0.05** |
+
+The pipeline lets the free ML model answer when it is at least 60% confident and asks Claude Haiku otherwise.
+That threshold was chosen from data: on clean tickets the ML model is never wrong above it, and on messy tickets
+95% of its mistakes fall below it. Reply drafts (Claude Opus, grounded in the help articles) cost about $0.012 each.
+
+## Impact estimate
 
 ```
 hours saved per week = tickets per week
@@ -59,8 +73,45 @@ hours saved per week = tickets per week
                      ÷ 60
 ```
 
-Every input will be stated as an explicit assumption, and the "share routed correctly" will come from our measured
-test results, not a guess. Misrouted tickets still need manual handling, so they count as zero savings.
+**Assumptions** (illustrative; replace with the team's real numbers):
+
+| Input | Value | Source |
+|---|---|---|
+| Tickets per week | 10,000 | Assumption: a mid-sized support team |
+| Manual triage time per ticket | 1.5 minutes (read, decide, route) | Assumption |
+| Share routed correctly | **95%** | Measured: 95.5% on messy tickets, the conservative end |
+| Agent cost | 25 EUR per hour | Assumption |
+
+Misrouted tickets still need manual handling, so they count as **zero savings**.
+
+**Result:** 10,000 × 1.5 × 0.95 ÷ 60 = **about 238 agent hours per week**, roughly 6 full-time people's worth of
+sorting, or about **5,900 EUR per week** at 25 EUR/hour.
+
+**Running cost:** classification about $0.50 per week. Reply drafts with Opus for every ticket: about $120 per week,
+small next to the time saved, but the first thing to optimise (e.g. draft only for categories where agents
+actually reuse drafts).
+
+**How sensitive is this?** Hours saved per week:
+
+| Tickets per week \ Minutes per ticket | 0.5 | 1.5 | 3 |
+|---|---|---|---|
+| 2,000 | 16 | 48 | 95 |
+| 10,000 | 79 | 238 | 475 |
+| 50,000 | 396 | 1,188 | 2,375 |
+
+Even at the low end, a small team handling 2,000 tickets a week at 30 seconds each saves about 2 working days a week.
+
+**Not counted (upside, not measured):**
+- Time saved by starting from a draft reply instead of a blank page. We haven't measured how often agents would
+  use the drafts as-is, so it's left out rather than guessed.
+- Faster first response for customers, because tickets land in the right queue immediately.
+
+**What these hours mean:** capacity, not headcount cuts. Time moves from sorting tickets to solving problems.
+
+## How I'd validate this with a real team
+1. Measure the real triage time per ticket (a week of timestamps, or ask agents).
+2. Run the pipeline in **shadow mode** for 2 weeks: it predicts, humans still route, and we compare.
+3. Use the shadow results to set the confidence threshold and decide which categories to auto-route first.
 
 ## What the data can and can't tell us
 

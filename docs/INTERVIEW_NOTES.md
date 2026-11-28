@@ -230,3 +230,66 @@ Total API spend for Session 3: about **$0.77** of the $5 budget.
 - **Ollama's background server didn't start** after install; started it directly with the model folder on G:.
 - **The local model's 94% looked bad** until the mistakes showed it was the label quirk above. Lesson: read the
   errors before drawing conclusions from a number.
+
+---
+
+## Session 4: Automation, dashboard, impact
+
+### What was built
+- `src/pipeline.py`: one ticket in -> classify (cascade) -> route to a team -> draft a reply -> store in SQLite.
+- `src/api.py`: FastAPI with `POST /tickets`, `GET /tickets`, `GET /tickets/{id}`, `GET /health`. Interactive docs
+  at `/docs`. Input is validated (empty messages are rejected with 422).
+- `dashboard/app.py`: Streamlit with three tabs: try a ticket, model performance, ticket data.
+- `Dockerfile` + `docker-compose.yml`: one image; compose starts the API and the dashboard, sharing one database.
+- `.github/workflows/ci.yml`: on every push, lint (ruff) + 14 tests, then a Docker build.
+- `docs/BUSINESS_CASE.md`: finished with the impact estimate. `README.md`: the two-minute overview.
+
+### The cascade (the main design decision)
+- **ML first, LLM only when the ML model is unsure.** The ML model's confidence is the probability it gives its top
+  category. Below **0.6**, Claude Haiku decides.
+- **Threshold chosen from data, not guessed:**
+
+| Threshold | Clean: auto-routed / accuracy of those | Messy: sent to LLM / share of ML errors caught |
+|---|---|---|
+| 0.5 | 99.1% / 100% | 57% / 89% |
+| **0.6** | **98.3% / 100%** | **73% / 95%** |
+| 0.8 | 94.1% / 100% | 86% / 100% |
+
+  0.6 is the point where nearly all of the ML model's mistakes go to the LLM while almost all clean tickets stay free.
+- **Result: the combination beats both parts.** Clean 100%, messy 95.5% (Haiku alone: 93.2%, ML alone: 56.8%),
+  for about $0.003-0.05 per 1,000 tickets. The two models make *different* mistakes, so each covers the other.
+- This also checks a caveat from Session 2: low confidence really does go with mistakes, so it's safe to use.
+
+### Decisions and trade-offs
+- **Haiku for classification, Opus for drafts.** Classification is a short, easy decision where Haiku is nearly as
+  good at 1/40 of the cost; drafting is customer-facing writing where quality matters more. Configurable.
+- **Graceful failure.** No API key, API down or out of credit -> the pipeline still works with the ML model's guess,
+  writes no draft, and flags the ticket `needs_review`. Tested.
+- **Human in the loop.** Drafts are suggestions for an agent; the `needs_review` flag marks tickets a person should
+  check first. Nothing is sent to a customer automatically.
+- **Saved predictions travel with the repo** (`data/predictions.csv`), so a fresh clone or the Docker image shows
+  the real comparison without paying to re-run the LLMs.
+- **The API key is never in the image.** It's read at run time from `.env`, which is excluded from git and from
+  Docker (`.dockerignore`).
+- **CPU-only PyTorch in Docker and CI:** the default install includes GPU libraries worth several GB we don't need.
+- **SQL parameters, never string-pasting** (e.g. `WHERE category = ?`), to avoid SQL injection habits.
+- **Skipped n8n** (low-code automation tool) for now; the API already makes the workflow callable from any tool.
+
+### Impact estimate (details in BUSINESS_CASE.md)
+- 10,000 tickets/week × 1.5 min × 95% correct ÷ 60 = **~238 agent hours/week** (~6 FTE of sorting).
+- Measured: accuracy and cost. Assumed: volume, minutes per ticket, hourly cost. Sensitivity table included.
+- Misroutes count as zero savings. Draft-reply time savings are left out because they weren't measured.
+- How I'd validate: measure real triage time, run in **shadow mode** for 2 weeks (predict, but humans still route),
+  then set the threshold and pick which categories to automate first.
+
+### Problems hit and how they were fixed (Session 4)
+- **Crash without an API key:** the pipeline caught `APIError`, but a missing key raises a different error class
+  (`AnthropicError`, the parent of all SDK errors). Fixed, and added a test for exactly this case.
+- **Dashboard showed cut-off values** ("Billing & P...") in the metric boxes; moved long values to plain text.
+- **Chart axis label on the wrong axis:** Streamlit swaps x/y labels for horizontal bars. Checked visually and fixed.
+- **Fresh databases had no comparison results:** exported predictions to CSV and load them in `ingest.py`.
+- **Linter findings:** `zip()` calls now use `strict=True`, so lists of different lengths raise an error instead of
+  silently dropping data.
+
+### Total API spend for the project
+About $0.82 of the $5 budget (Session 3 comparison ~$0.73, reply drafts and pipeline tests ~$0.09).
