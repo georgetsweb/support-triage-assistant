@@ -116,7 +116,7 @@ def run(method_keys):
                     "SELECT message FROM predictions WHERE method=? AND dataset=?", (label, dataset))}
                 todo = df[~df["message"].isin(done)]
                 print(f"{label} / {dataset}: {len(done)} done, {len(todo)} to go")
-                for message, true_category in zip(todo["message"], todo["category"]):
+                for message, true_category in zip(todo["message"], todo["category"], strict=True):
                     if spent >= BUDGET_PER_RUN:
                         print(f"Budget of ${BUDGET_PER_RUN} reached, stopping.")
                         return
@@ -134,6 +134,7 @@ def report():
     """Build the comparison table from the stored predictions and save it to docs/results.md."""
     with sqlite3.connect(classifier.DB_PATH) as conn:
         df = pd.read_sql("SELECT * FROM predictions", conn)
+    df.to_csv(ROOT / "data" / "predictions.csv", index=False)  # ingest.py reloads this into a fresh database
     df["correct"] = df["predicted"] == df["true_category"]
     rows = []
     for method, g in df.groupby("method", sort=False):

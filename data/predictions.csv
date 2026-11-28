@@ -1,0 +1,977 @@
+method,dataset,message,true_category,predicted,seconds,cost_usd
+ML: TF-IDF + logistic regression,clean,editing standard  account,ACCOUNT,ACCOUNT,0.010966000001644716,0.0
+ML: TF-IDF + logistic regression,clean,update details on {{Account Type}} account,ACCOUNT,ACCOUNT,0.0009657999980845489,0.0
+ML: TF-IDF + logistic regression,clean,i dont know how i can change to tye {{Account Type}} account,ACCOUNT,ACCOUNT,0.0011685000026773196,0.0
+ML: TF-IDF + logistic regression,clean,I'm  trying to notify of errors with registrations,ACCOUNT,ACCOUNT,0.0012821999989682809,0.0
+ML: TF-IDF + logistic regression,clean,could you help me check the status of my restitution?,REFUND,REFUND,0.0011899000019184314,0.0
+ML: TF-IDF + logistic regression,clean,how can I order several goddamn articles?,ORDER,ORDER,0.0012146000008215196,0.0
+ML: TF-IDF + logistic regression,clean,where to request a rebate,REFUND,REFUND,0.0013044000006630085,0.0
+ML: TF-IDF + logistic regression,clean,help me to see in what situations can i request a refund,REFUND,REFUND,0.0013043999970250297,0.0
+ML: TF-IDF + logistic regression,clean,can you help me lodging a complaint against your company?,FEEDBACK,FEEDBACK,0.0012062999994668644,0.0
+ML: TF-IDF + logistic regression,clean,wanna chevk the invoices from 8 years ago how could i do it,INVOICE,INVOICE,0.0011870000016642734,0.0
+ML: TF-IDF + logistic regression,clean,assistance submitting another delivery address,SHIPPING,SHIPPING,0.0011503999994602054,0.0
+ML: TF-IDF + logistic regression,clean,help me talking to customer service,CONTACT,CONTACT,0.0015297000027203467,0.0
+ML: TF-IDF + logistic regression,clean,I want assistance to create a freemium account,ACCOUNT,ACCOUNT,0.001096500000130618,0.0
+ML: TF-IDF + logistic regression,clean,correct data on freemium account,ACCOUNT,ACCOUNT,0.0011957999995502178,0.0
+ML: TF-IDF + logistic regression,clean,is there a way to send a review for ur services,FEEDBACK,FEEDBACK,0.0011234000012336764,0.0
+ML: TF-IDF + logistic regression,clean,"I have to check what payment methods are accepted, help me",PAYMENT,PAYMENT,0.0010557999994489364,0.0
+ML: TF-IDF + logistic regression,clean,where do i get an compensation of money,REFUND,REFUND,0.0012263999997230712,0.0
+ML: TF-IDF + logistic regression,clean,i want help talking with an operator,CONTACT,CONTACT,0.0010314999999536667,0.0
+ML: TF-IDF + logistic regression,clean,want help to give a quick look at invoice #12588,INVOICE,INVOICE,0.0011405999975977466,0.0
+ML: TF-IDF + logistic regression,clean,I need to remove a standard account,ACCOUNT,ACCOUNT,0.0012239999996381812,0.0
+ML: TF-IDF + logistic regression,clean,I need to remove several bloody articles from order {{Order Number}},ORDER,ORDER,0.00112490000174148,0.0
+ML: TF-IDF + logistic regression,clean,I have  to notify of problems with a registration,ACCOUNT,ACCOUNT,0.0010398999984317925,0.0
+ML: TF-IDF + logistic regression,clean,where do I check what payment options you accept?,PAYMENT,PAYMENT,0.0011266000001342036,0.0
+ML: TF-IDF + logistic regression,clean,seed under which circumstances can I ask for a refund,REFUND,REFUND,0.0009575000003678724,0.0
+ML: TF-IDF + logistic regression,clean,reset the PIN code of my user,ACCOUNT,ACCOUNT,0.0011110000014014076,0.0
+ML: TF-IDF + logistic regression,clean,I call to makle a customer claim against your business,FEEDBACK,FEEDBACK,0.0012131999974371865,0.0
+ML: TF-IDF + logistic regression,clean,supportsetting a new shipping address up,SHIPPING,SHIPPING,0.0009532000003673602,0.0
+ML: TF-IDF + logistic regression,clean,how do I retrieve the password of my account?,ACCOUNT,ACCOUNT,0.0011341999997966923,0.0
+ML: TF-IDF + logistic regression,clean,how do i check at what time i can call  customer service,CONTACT,CONTACT,0.0009597000025678426,0.0
+ML: TF-IDF + logistic regression,clean,help to sign up to your company newsleyter,SUBSCRIPTION,SUBSCRIPTION,0.001135200000135228,0.0
+ML: TF-IDF + logistic regression,clean,I have to inform of issues with a registration,ACCOUNT,ACCOUNT,0.0013920999990659766,0.0
+ML: TF-IDF + logistic regression,clean,help me to speak with customer assistance,CONTACT,CONTACT,0.001175500001409091,0.0
+ML: TF-IDF + logistic regression,clean,"I have to check when will my package arrive, help me",DELIVERY,DELIVERY,0.0009766000002855435,0.0
+ML: TF-IDF + logistic regression,clean,i need help to check how long it takes for my item to arrive,DELIVERY,DELIVERY,0.0012216999966767617,0.0
+ML: TF-IDF + logistic regression,clean,i want assistance seeing ur avbailable payment options,PAYMENT,PAYMENT,0.001099400000384776,0.0
+ML: TF-IDF + logistic regression,clean,how can I see the early exit penalies?,CANCEL,CANCEL,0.0011469999990367796,0.0
+ML: TF-IDF + logistic regression,clean,need help to check in which cases can i ask to be refunded,REFUND,REFUND,0.0011574000018299557,0.0
+ML: TF-IDF + logistic regression,clean,trouble setting up my secondarydelivery address,SHIPPING,SHIPPING,0.0009548999987600837,0.0
+ML: TF-IDF + logistic regression,clean,"I need to see when will my package arrive, how do I do it?",DELIVERY,DELIVERY,0.0011408999998820946,0.0
+ML: TF-IDF + logistic regression,clean,I try to see in what situations can I request reimbursements,REFUND,REFUND,0.0011468000011518598,0.0
+ML: TF-IDF + logistic regression,clean,i need information about {{Account Category}} account cancellations,ACCOUNT,ACCOUNT,0.0011040999997931067,0.0
+ML: TF-IDF + logistic regression,clean,show me under whcih circumstances can i ask to be refunded,REFUND,REFUND,0.0012062999994668644,0.0
+ML: TF-IDF + logistic regression,clean,i do not know what i need to do to remove the {{Account Type}} account,ACCOUNT,ACCOUNT,0.0009643999983381946,0.0
+ML: TF-IDF + logistic regression,clean,how to use the {{Account Category}} profile?,ACCOUNT,ACCOUNT,0.0010653999997884966,0.0
+ML: TF-IDF + logistic regression,clean,i have an question about the payment,PAYMENT,PAYMENT,0.0009614000009605661,0.0
+ML: TF-IDF + logistic regression,clean,can I check the early termination penalty?,CANCEL,CANCEL,0.0008670999995956663,0.0
+ML: TF-IDF + logistic regression,clean,help to check what shipping options i have,DELIVERY,DELIVERY,0.0010743999991973396,0.0
+ML: TF-IDF + logistic regression,clean,I try to purchase some items,ORDER,ORDER,0.0012284999975236133,0.0
+ML: TF-IDF + logistic regression,clean,i want information about a shipping address modification,SHIPPING,SHIPPING,0.0010717000004660804,0.0
+ML: TF-IDF + logistic regression,clean,correcting data on gold account,ACCOUNT,ACCOUNT,0.0012034999999741558,0.0
+ML: TF-IDF + logistic regression,clean,i want help subscribing to the newsltter,SUBSCRIPTION,SUBSCRIPTION,0.000887700000021141,0.0
+ML: TF-IDF + logistic regression,clean,i cannot pay for these product how do i cancel the order,ORDER,ORDER,0.0011343000005581416,0.0
+ML: TF-IDF + logistic regression,clean,help solving a goddamn error with online payments,PAYMENT,PAYMENT,0.0008968000001914334,0.0
+ML: TF-IDF + logistic regression,clean,cancel purchase113542617735902,ORDER,ORDER,0.0015122000004339498,0.0
+ML: TF-IDF + logistic regression,clean,i want help to open a {{Account Category}} account for my dad,ACCOUNT,ACCOUNT,0.0011532000025908928,0.0
+ML: TF-IDF + logistic regression,clean,i need assistance seeing ur allowed payment options,PAYMENT,PAYMENT,0.001113999998779036,0.0
+ML: TF-IDF + logistic regression,clean,I want help giving a quick look at invoice #85632,INVOICE,INVOICE,0.0013108000021020416,0.0
+ML: TF-IDF + logistic regression,clean,i dont know what to do to look for the invoice #85632,INVOICE,INVOICE,0.0011172999984410126,0.0
+ML: TF-IDF + logistic regression,clean,updating premium accojnt,ACCOUNT,ACCOUNT,0.0012046999981976114,0.0
+ML: TF-IDF + logistic regression,clean,how could I edit my damn user?,ACCOUNT,ACCOUNT,0.0008914999998523854,0.0
+ML: TF-IDF + logistic regression,clean,help to see if there is anything wrong with the refund,REFUND,REFUND,0.0011590000030992087,0.0
+ML: TF-IDF + logistic regression,clean,want help reporting issues with online payments,PAYMENT,PAYMENT,0.001142599998274818,0.0
+ML: TF-IDF + logistic regression,clean,i dont know how to take a quick look at the bill #12588,INVOICE,INVOICE,0.0011369000021659303,0.0
+ML: TF-IDF + logistic regression,clean,I need ehlp seeing the termination fees,CANCEL,CANCEL,0.001049799997417722,0.0
+ML: TF-IDF + logistic regression,clean,i need assistance checking my  invoice from {{Person Name}},INVOICE,INVOICE,0.0010064999987662304,0.0
+ML: TF-IDF + logistic regression,clean,where is order {{Order Number}}?,ORDER,ORDER,0.001229999998031417,0.0
+ML: TF-IDF + logistic regression,clean,talk with customer service,CONTACT,CONTACT,0.0008386000008613337,0.0
+ML: TF-IDF + logistic regression,clean,I don't know how to get in touch with customer assistance,CONTACT,CONTACT,0.0011505000002216548,0.0
+ML: TF-IDF + logistic regression,clean,assistyance to file a damn claim against ur organization,FEEDBACK,FEEDBACK,0.001092199996492127,0.0
+ML: TF-IDF + logistic regression,clean,I want assistance entering my delivery address,SHIPPING,SHIPPING,0.0011563000007299706,0.0
+ML: TF-IDF + logistic regression,clean,i have got to create a platinum account how can i do it,ACCOUNT,ACCOUNT,0.001126200000726385,0.0
+ML: TF-IDF + logistic regression,clean,wanna see ur refund polcy,REFUND,REFUND,0.0010809999985212926,0.0
+ML: TF-IDF + logistic regression,clean,i have to check in what situatins can i ask to be reimbursed,REFUND,REFUND,0.0010645000002114102,0.0
+ML: TF-IDF + logistic regression,clean,where to change the address,SHIPPING,SHIPPING,0.001113999998779036,0.0
+ML: TF-IDF + logistic regression,clean,help receiving ur corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,0.0012772999980370514,0.0
+ML: TF-IDF + logistic regression,clean,is it possible to change to the {{Account Category}} account,ACCOUNT,ACCOUNT,0.0011273999989498407,0.0
+ML: TF-IDF + logistic regression,clean,how to purchase some articles?,ORDER,ORDER,0.0011587999979383312,0.0
+ML: TF-IDF + logistic regression,clean,i want assistance to write an opinion about a service,FEEDBACK,FEEDBACK,0.0010966000008920673,0.0
+ML: TF-IDF + logistic regression,clean,i call to leave some feedack,FEEDBACK,FEEDBACK,0.001001900000119349,0.0
+ML: TF-IDF + logistic regression,clean,i try to seehow long it takes for my package to arrive,DELIVERY,DELIVERY,0.0010760000004665926,0.0
+ML: TF-IDF + logistic regression,clean,want help to see the shipping options,DELIVERY,DELIVERY,0.0008870999990904238,0.0
+ML: TF-IDF + logistic regression,clean,i want assistance checking how soon can i expect the item,DELIVERY,DELIVERY,0.001016500002151588,0.0
+ML: TF-IDF + logistic regression,clean,"I have got to list the payment modalities, help mne",PAYMENT,PAYMENT,0.0011353000008966774,0.0
+ML: TF-IDF + logistic regression,clean,could I see your reimbursement policy?,REFUND,REFUND,0.001092000002245186,0.0
+ML: TF-IDF + logistic regression,clean,how can i tfack purchase {{Order Number}},ORDER,ORDER,0.0009083000004466157,0.0
+ML: TF-IDF + logistic regression,clean,check the bill from {{Person Name}},INVOICE,INVOICE,0.0012132000010751653,0.0
+ML: TF-IDF + logistic regression,clean,I don't know how I could oen a premium account for my fiance,ACCOUNT,ACCOUNT,0.0011818999992101453,0.0
+ML: TF-IDF + logistic regression,clean,do ya ship toFinland,DELIVERY,DELIVERY,0.0010423999992781319,0.0
+ML: TF-IDF + logistic regression,clean,can you help me to list your paymnet modalities?,PAYMENT,PAYMENT,0.001209099998959573,0.0
+ML: TF-IDF + logistic regression,clean,reporting issues with payments,PAYMENT,PAYMENT,0.0009781000007933471,0.0
+ML: TF-IDF + logistic regression,clean,I'm trying to speak with an assistant,CONTACT,CONTACT,0.001179700000648154,0.0
+ML: TF-IDF + logistic regression,clean,i need help seeingwhen will my package arrive,DELIVERY,DELIVERY,0.001077400000212947,0.0
+ML: TF-IDF + logistic regression,clean,I need help to inform of a problem with payments,PAYMENT,PAYMENT,0.0011120000017399434,0.0
+ML: TF-IDF + logistic regression,clean,I do not know what I need to do to receive reimbursemenrs,REFUND,REFUND,0.0009372999993502162,0.0
+ML: TF-IDF + logistic regression,clean,i do not know what i need to do to download my bill #00108,INVOICE,INVOICE,0.0009403000003658235,0.0
+ML: TF-IDF + logistic regression,clean,help deleting some items from order {{Order Number}},ORDER,ORDER,0.0012414000011631288,0.0
+ML: TF-IDF + logistic regression,clean,I don't know how I can check what shipping options you offer,DELIVERY,DELIVERY,0.0011125999990326818,0.0
+ML: TF-IDF + logistic regression,clean,I have to  inform of sign-up problems,ACCOUNT,ACCOUNT,0.0014365999995789025,0.0
+ML: TF-IDF + logistic regression,clean,are there early termination fees?,CANCEL,CANCEL,0.00138140000126441,0.0
+ML: TF-IDF + logistic regression,clean,help making a consumer claim against your organization,FEEDBACK,FEEDBACK,0.0011642000026768073,0.0
+ML: TF-IDF + logistic regression,clean,is it possible to see the available pyment options,PAYMENT,DELIVERY,0.001316200003202539,0.0
+ML: TF-IDF + logistic regression,clean,problems with cancelling purchase {{Order Number}},ORDER,ORDER,0.0011358000010659453,0.0
+ML: TF-IDF + logistic regression,clean,I cannot recover my user PIN,ACCOUNT,ACCOUNT,0.001144399997428991,0.0
+ML: TF-IDF + logistic regression,clean,i dont know how i can enter a secondary shipping address,SHIPPING,SHIPPING,0.0012200999990454875,0.0
+ML: TF-IDF + logistic regression,clean,assistance to report troubles with payments,PAYMENT,PAYMENT,0.0010114999968209304,0.0
+ML: TF-IDF + logistic regression,clean,need assistance to set my secondary delivery address up,SHIPPING,SHIPPING,0.0010852999985218048,0.0
+ML: TF-IDF + logistic regression,clean,I don't know how I can camcel purchase {{Order Number}},ORDER,ORDER,0.0010634999998728745,0.0
+ML: TF-IDF + logistic regression,clean,I need help to call customer assistance,CONTACT,CONTACT,0.0011529999974300154,0.0
+ML: TF-IDF + logistic regression,clean,I need help to sign up to your company newsletter,SUBSCRIPTION,SUBSCRIPTION,0.001022799999191193,0.0
+ML: TF-IDF + logistic regression,clean,I do not know how to download the bill #85632,INVOICE,INVOICE,0.0011061000004701782,0.0
+ML: TF-IDF + logistic regression,clean,what do I need to do to order a few of your product?,ORDER,ORDER,0.0011537000027601607,0.0
+ML: TF-IDF + logistic regression,clean,want help to subscribe to your company newsletter,SUBSCRIPTION,SUBSCRIPTION,0.00108620000173687,0.0
+ML: TF-IDF + logistic regression,clean,help me speak with somebody,CONTACT,CONTACT,0.0010732999980973545,0.0
+ML: TF-IDF + logistic regression,clean,want assistance to update my shipping address,SHIPPING,SHIPPING,0.0008713999995961785,0.0
+ML: TF-IDF + logistic regression,clean,assistance lodging a customer claim,FEEDBACK,FEEDBACK,0.0010836999972525518,0.0
+ML: TF-IDF + logistic regression,clean,how can i see order {{Order Number}} status,ORDER,ORDER,0.001095399999030633,0.0
+ML: TF-IDF + logistic regression,clean,I am trying to notify of problems with onine payments,PAYMENT,PAYMENT,0.0011207999996258877,0.0
+ML: TF-IDF + logistic regression,clean,I do not know what I have to do to download the bill #37777,INVOICE,INVOICE,0.0008645000016258564,0.0
+ML: TF-IDF + logistic regression,clean,"I can't remembner my pass, can you help me to retrieve it?",ACCOUNT,ACCOUNT,0.0008874999984982423,0.0
+ML: TF-IDF + logistic regression,clean,where could I file a damn claim against your business?,FEEDBACK,FEEDBACK,0.0010662000022421125,0.0
+ML: TF-IDF + logistic regression,clean,correct details on pro account,ACCOUNT,ACCOUNT,0.001221300000906922,0.0
+ML: TF-IDF + logistic regression,clean,I'm trying to find information about  modifying the address,SHIPPING,SHIPPING,0.0010761999983515125,0.0
+ML: TF-IDF + logistic regression,clean,i have got to obtain an reimbursement of money,REFUND,REFUND,0.0012880000031145755,0.0
+ML: TF-IDF + logistic regression,clean,create {{Account Category}} account for wife,ACCOUNT,ACCOUNT,0.0011325000014039688,0.0
+ML: TF-IDF + logistic regression,clean,i dont know what i have to do to see the rebate status,REFUND,REFUND,0.0011266000001342036,0.0
+ML: TF-IDF + logistic regression,clean,I have an issue modifying the bloody address,SHIPPING,SHIPPING,0.0011501000008138362,0.0
+ML: TF-IDF + logistic regression,clean,I need assistance checking how soon can I expect my delivery,DELIVERY,DELIVERY,0.0011904999992111698,0.0
+ML: TF-IDF + logistic regression,clean,can uhelp me to speak with a person,CONTACT,CONTACT,0.0011090000007243361,0.0
+ML: TF-IDF + logistic regression,clean,where do I submit feedback about a product?,FEEDBACK,FEEDBACK,0.0010569000005489215,0.0
+ML: TF-IDF + logistic regression,clean,checking early exit fee,CANCEL,CANCEL,0.0008678000012878329,0.0
+ML: TF-IDF + logistic regression,clean,there is an error trying to update my address,SHIPPING,SHIPPING,0.0012282999996386934,0.0
+ML: TF-IDF + logistic regression,clean,I want assistance modifying my shippimg address,SHIPPING,SHIPPING,0.0010081000000354834,0.0
+ML: TF-IDF + logistic regression,clean,wann open a premium account how can i do it,ACCOUNT,ACCOUNT,0.0010796999995363876,0.0
+ML: TF-IDF + logistic regression,clean,assistance with cancelling pucrhase {{Order Number}},ORDER,ORDER,0.0011998999980278313,0.0
+ML: TF-IDF + logistic regression,clean,can uhelp me change the data on my profile,ACCOUNT,ACCOUNT,0.001116400002501905,0.0
+ML: TF-IDF + logistic regression,clean,"I have to shop an article, I need help",ORDER,ORDER,0.0010637000013957731,0.0
+ML: TF-IDF + logistic regression,clean,i dont know what i have to do to track the restitution,REFUND,REFUND,0.0010760999975900631,0.0
+ML: TF-IDF + logistic regression,clean,do you have a method to send some feedback for a product ?,FEEDBACK,FEEDBACK,0.001199300000735093,0.0
+ML: TF-IDF + logistic regression,clean,i dont know what i need to do to purchase some products,ORDER,ORDER,0.001664100000198232,0.0
+ML: TF-IDF + logistic regression,clean,want help seeing how soon can i expect the parcel,DELIVERY,DELIVERY,0.0009347000013804063,0.0
+ML: TF-IDF + logistic regression,clean,I have a question about a forgotten access key,ACCOUNT,ACCOUNT,0.0014276000001700595,0.0
+ML: TF-IDF + logistic regression,clean,I don't kmow how I can make a claim,FEEDBACK,FEEDBACK,0.002590199997939635,0.0
+ML: TF-IDF + logistic regression,clean,correct info onpro account,ACCOUNT,ACCOUNT,0.0012337000007391907,0.0
+ML: TF-IDF + logistic regression,clean,how do I look for bill #12588?,INVOICE,INVOICE,0.0016203000013774727,0.0
+ML: TF-IDF + logistic regression,clean,"I no longer need the bloody {{Account Type}} account, can I remove it?",ACCOUNT,ACCOUNT,0.0011202000023331493,0.0
+ML: TF-IDF + logistic regression,clean,how to use the pro profile,ACCOUNT,ACCOUNT,0.001288900002691662,0.0
+ML: TF-IDF + logistic regression,clean,remove item from order {{Order Number}},ORDER,ORDER,0.001209400001243921,0.0
+ML: TF-IDF + logistic regression,clean,helpme seeing the early exit fee,CANCEL,CANCEL,0.0012268999998923391,0.0
+ML: TF-IDF + logistic regression,clean,can I report a problem with a signup?,ACCOUNT,ACCOUNT,0.0011818999992101453,0.0
+ML: TF-IDF + logistic regression,clean,what do i have to do to notify of a registration problem,ACCOUNT,ACCOUNT,0.0012319999987084884,0.0
+ML: TF-IDF + logistic regression,clean,where to request compensations of money?,REFUND,REFUND,0.0011775000020861626,0.0
+ML: TF-IDF + logistic regression,clean,I don't know what I have to do to chat with an operator,CONTACT,CONTACT,0.0012878999987151474,0.0
+ML: TF-IDF + logistic regression,clean,how can i check the current status of my compensation,REFUND,REFUND,0.00124119999964023,0.0
+ML: TF-IDF + logistic regression,clean,i have issues trying to modify my shipping address,SHIPPING,SHIPPING,0.0011344999984430615,0.0
+ML: TF-IDF + logistic regression,clean,i need assistance leaving a review about ur company,FEEDBACK,FEEDBACK,0.0009513999975752085,0.0
+ML: TF-IDF + logistic regression,clean,I have got to cancel order {{Order Number}},ORDER,ORDER,0.0011416000015742611,0.0
+ML: TF-IDF + logistic regression,clean,I need asisstance unsubscribing from your newsletter,SUBSCRIPTION,SUBSCRIPTION,0.0009471000012126751,0.0
+ML: TF-IDF + logistic regression,clean,i have to check the status of order {{Order Number}},ORDER,ORDER,0.0009766000002855435,0.0
+ML: TF-IDF + logistic regression,clean,I want assistance downloading boll #37777,INVOICE,INVOICE,0.0009309999986726325,0.0
+ML: TF-IDF + logistic regression,clean,help me solve a trouble with online payments,PAYMENT,PAYMENT,0.0012757000004057772,0.0
+ML: TF-IDF + logistic regression,clean,how do i see at what time customer support availabl is,CONTACT,CONTACT,0.00098249999791733,0.0
+ML: TF-IDF + logistic regression,clean,"I want to track my rebate, I need assistance",REFUND,REFUND,0.0011539000006450806,0.0
+ML: TF-IDF + logistic regression,clean,where can i find information about the methods for shipment,DELIVERY,DELIVERY,0.0010876999986066949,0.0
+ML: TF-IDF + logistic regression,clean,correcting details on premium account,ACCOUNT,ACCOUNT,0.0010169000015594065,0.0
+ML: TF-IDF + logistic regression,clean,I need help seeing purchase {{Order Number}} current status,ORDER,ORDER,0.0009968999984266702,0.0
+ML: TF-IDF + logistic regression,clean,"I want a different damn {{Account Category}} account, help me opening it",ACCOUNT,ACCOUNT,0.0012526999998954125,0.0
+ML: TF-IDF + logistic regression,clean,"I have to see order {{Order Number}} current status, help me",ORDER,ORDER,0.0011219000007258728,0.0
+ML: TF-IDF + logistic regression,clean,were can I leave a review for your services?,FEEDBACK,FEEDBACK,0.0012749999987136107,0.0
+ML: TF-IDF + logistic regression,clean,I want help opening a {{Account Category}} account,ACCOUNT,ACCOUNT,0.0011407999991206452,0.0
+ML: TF-IDF + logistic regression,clean,I need to ese the early exit fee,CANCEL,CANCEL,0.0013076000032015145,0.0
+ML: TF-IDF + logistic regression,clean,want assistance to see in what cases can i request refunds,REFUND,REFUND,0.0009711999991850462,0.0
+ML: TF-IDF + logistic regression,clean,can I swap some items of purchase {{Order Number}}?,ORDER,ORDER,0.0012427000001480337,0.0
+ML: TF-IDF + logistic regression,clean,I have to look for bill #12588,INVOICE,INVOICE,0.0009021000005304813,0.0
+ML: TF-IDF + logistic regression,clean,can you help me to see the early exit charge?,CANCEL,CANCEL,0.0012239999996381812,0.0
+ML: TF-IDF + logistic regression,clean,I cannot subscribeto the corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,0.0011422999996284489,0.0
+ML: TF-IDF + logistic regression,clean,is it possible to notify of a problem with a signup?,ACCOUNT,ACCOUNT,0.0012203999976918567,0.0
+ML: TF-IDF + logistic regression,clean,contact person,CONTACT,CONTACT,0.0011128000005555805,0.0
+ML: TF-IDF + logistic regression,clean,I need assitance getting the invoice #00108,INVOICE,INVOICE,0.0011933000023418572,0.0
+ML: TF-IDF + logistic regression,clean,I have to see how long it takes for my shipment to arrive,DELIVERY,DELIVERY,0.0010916999999608379,0.0
+ML: TF-IDF + logistic regression,clean,i cant modify my delivery address,SHIPPING,SHIPPING,0.0012440000027709175,0.0
+ML: TF-IDF + logistic regression,clean,I want to leave a comment for your services,FEEDBACK,FEEDBACK,0.000988700001471443,0.0
+ML: TF-IDF + logistic regression,clean,I need assistance resetting the PIN of my profile,ACCOUNT,ACCOUNT,0.0012064000002283137,0.0
+ML: TF-IDF + logistic regression,clean,i want help to report a payment issue,PAYMENT,PAYMENT,0.001244900002348004,0.0
+ML: TF-IDF + logistic regression,clean,I want assistance demanding rebates of my money,REFUND,REFUND,0.0012147999987064395,0.0
+ML: TF-IDF + logistic regression,clean,"I have got to make a customer reclamation, how to do it?",FEEDBACK,FEEDBACK,0.0012284000004001427,0.0
+ML: TF-IDF + logistic regression,clean,I try to create a pro account for my daughter,ACCOUNT,ACCOUNT,0.0010318999993614852,0.0
+ML: TF-IDF + logistic regression,clean,need help speaking with an agent,CONTACT,CONTACT,0.001095200001145713,0.0
+ML: TF-IDF + logistic regression,clean,updating info on premium account,ACCOUNT,ACCOUNT,0.0011384999997972045,0.0
+ML: TF-IDF + logistic regression,clean,how can i submit my shipping address,SHIPPING,SHIPPING,0.0010301000002073124,0.0
+ML: TF-IDF + logistic regression,clean,where to inform of an issue with a sign-up?,ACCOUNT,ACCOUNT,0.0011400000003050081,0.0
+ML: TF-IDF + logistic regression,clean,help me to unsubscribe to the corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,0.0011737000022549182,0.0
+ML: TF-IDF + logistic regression,clean,help seeing what hours customer assistance available is,CONTACT,CONTACT,0.001082500002667075,0.0
+ML: TF-IDF + logistic regression,clean,"I made a mistake, I have got to modify purchase {{Order Number}}",ORDER,ORDER,0.0008521999989170581,0.0
+ML: TF-IDF + logistic regression,clean,how do I retrieve the password of my user profile?,ACCOUNT,ACCOUNT,0.0011811000003945082,0.0
+ML: TF-IDF + logistic regression,clean,i dont know what i need to do to download my inovice #00108,INVOICE,INVOICE,0.0011104000004706904,0.0
+ML: TF-IDF + logistic regression,clean,would it be possible to swap an article of order {{Order Number}}?,ORDER,ORDER,0.0013548999995691702,0.0
+ML: TF-IDF + logistic regression,clean,I need to file a consumer claim against your business,FEEDBACK,FEEDBACK,0.001170399998954963,0.0
+ML: TF-IDF + logistic regression,clean,can you help me inform of an problem with sign-up?,ACCOUNT,ACCOUNT,0.001154800000222167,0.0
+ML: TF-IDF + logistic regression,clean,can you help me to speak to customer support?,CONTACT,CONTACT,0.0009540999999444466,0.0
+ML: TF-IDF + logistic regression,clean,update order {{Order Number}},ORDER,ORDER,0.000997700000880286,0.0
+ML: TF-IDF + logistic regression,messy,you charged my card twice this month!!! fix it,PAYMENT,ACCOUNT,0.001035299999784911,0.0
+ML: TF-IDF + logistic regression,messy,"payment keeps failing at checkout, tried 3 different cards. is your site broken or what",PAYMENT,PAYMENT,0.0008698999990883749,0.0
+ML: TF-IDF + logistic regression,messy,"hi, my bank says the transaction was blocked?? what do i do now, i really need this order",PAYMENT,ORDER,0.0013041999991401099,0.0
+ML: TF-IDF + logistic regression,messy,can i pay with paypal or do u only take cards,PAYMENT,PAYMENT,0.0012142999985371716,0.0
+ML: TF-IDF + logistic regression,messy,is klarna-style pay later thing available or nah,PAYMENT,PAYMENT,0.0012896000007458497,0.0
+ML: TF-IDF + logistic regression,messy,"the app keeps logging me out every 5 min, super annoying",ACCOUNT,CANCEL,0.0008300999979837798,0.0
+ML: TF-IDF + logistic regression,messy,forgot my pw and the reset mail never shows up. been waiting an hour,ACCOUNT,ACCOUNT,0.0008869000012055039,0.0
+ML: TF-IDF + logistic regression,messy,"i want to upgrade to the gold thing, how",ACCOUNT,ACCOUNT,0.0010895000013988465,0.0
+ML: TF-IDF + logistic regression,messy,"pls remove all my data and close my profile, i dont use your shop anymore",ACCOUNT,ACCOUNT,0.001226299998961622,0.0
+ML: TF-IDF + logistic regression,messy,"Hello, I have been trying to register for two days now and every time I click the confirm link it says expired. Can someone look into it, thanks",ACCOUNT,ACCOUNT,0.0013207999982114416,0.0
+ML: TF-IDF + logistic regression,messy,do u ship to bulgaria,DELIVERY,ACCOUNT,0.001130399999965448,0.0
+ML: TF-IDF + logistic regression,messy,whats the fastest way to get it before saturday? its a birthday present,DELIVERY,REFUND,0.0010801999997056555,0.0
+ML: TF-IDF + logistic regression,messy,how many days for delivery to germany usually,DELIVERY,DELIVERY,0.0011180000001331791,0.0
+ML: TF-IDF + logistic regression,messy,can i pick it up from a locker instead of home delivery,DELIVERY,SHIPPING,0.0010884000002988614,0.0
+ML: TF-IDF + logistic regression,messy,"I moved last week, please make sure my next order goes to the new place",SHIPPING,ORDER,0.0013531000004149973,0.0
+ML: TF-IDF + logistic regression,messy,"typo in my street name on the order i just made, house number is 14 not 41!!",SHIPPING,ORDER,0.0013480999987223186,0.0
+ML: TF-IDF + logistic regression,messy,need to add my office as a second adress for deliveries,SHIPPING,ACCOUNT,0.0010860000002139714,0.0
+ML: TF-IDF + logistic regression,messy,how long do I have to send back a jacket I dont like,REFUND,REFUND,0.001054599997587502,0.0
+ML: TF-IDF + logistic regression,messy,"returned the shoes 2 weeks ago, still no money back. where is it",REFUND,REFUND,0.0012171999987913296,0.0
+ML: TF-IDF + logistic regression,messy,"the kettle arrived broken, i want my money back not a replacement",REFUND,REFUND,0.0009570000001986045,0.0
+ML: TF-IDF + logistic regression,messy,"Hello, I ordered 3 weeks ago and still nothing. If it doesn't come by Friday I want my money back.",REFUND,REFUND,0.0010665999980119523,0.0
+ML: TF-IDF + logistic regression,messy,can i get a refund on a gift card,REFUND,REFUND,0.0010431000009702984,0.0
+ML: TF-IDF + logistic regression,messy,"ordered the wrong size, can i still change it? havent got shipping email yet",ORDER,SHIPPING,0.0012450000031094532,0.0
+ML: TF-IDF + logistic regression,messy,where is my parcel?? tracking hasnt moved since monday,ORDER,ACCOUNT,0.001109500000893604,0.0
+ML: TF-IDF + logistic regression,messy,i want to cancel the order i placed this morning before it ships,ORDER,ORDER,0.0012279000002308749,0.0
+ML: TF-IDF + logistic regression,messy,"how do i actually buy something, i cant find the checkout button on mobile",ORDER,ORDER,0.0009149999968940392,0.0
+ML: TF-IDF + logistic regression,messy,it says delivered but theres nothing at my door,ORDER,ACCOUNT,0.0009441000001970679,0.0
+ML: TF-IDF + logistic regression,messy,need an invoice with my company VAT number for accounting,INVOICE,INVOICE,0.0011676000031002332,0.0
+ML: TF-IDF + logistic regression,messy,"the invoice shows the wrong amount, i paid less with a discount code",INVOICE,INVOICE,0.0011559999984456226,0.0
+ML: TF-IDF + logistic regression,messy,where can i download receipts for my last 3 orders,INVOICE,INVOICE,0.0009271999988413882,0.0
+ML: TF-IDF + logistic regression,messy,if i quit my annual gold plan now do i have to pay something extra,CANCEL,ACCOUNT,0.001083300001482712,0.0
+ML: TF-IDF + logistic regression,messy,whats the penalty for ending the yearly membership early,CANCEL,CANCEL,0.0009328999985882547,0.0
+ML: TF-IDF + logistic regression,messy,stop sending me promo emails every day!!,SUBSCRIPTION,FEEDBACK,0.0011993999978585634,0.0
+ML: TF-IDF + logistic regression,messy,how do i sign up for the newsletter to get the discount code,SUBSCRIPTION,SUBSCRIPTION,0.0012037000014970545,0.0
+ML: TF-IDF + logistic regression,messy,"I want to speak to a real person, not a bot",CONTACT,CONTACT,0.000835999999253545,0.0
+ML: TF-IDF + logistic regression,messy,what are your phone support hours,CONTACT,CONTACT,0.00108140000156709,0.0
+ML: TF-IDF + logistic regression,messy,Is there an email I can write to? the chat doesnt work for me,CONTACT,FEEDBACK,0.0010787999999593012,0.0
+ML: TF-IDF + logistic regression,messy,"your courier threw my package over the fence, absolutely unacceptable service",FEEDBACK,ACCOUNT,0.0009035000002768356,0.0
+ML: TF-IDF + logistic regression,messy,"just wanted to say the support girl yesterday was amazing, thank you",FEEDBACK,CONTACT,0.0009288000001106411,0.0
+ML: TF-IDF + logistic regression,messy,I'd like to leave a review for the blender I bought,FEEDBACK,FEEDBACK,0.0009468000025663059,0.0
+ML: TF-IDF + logistic regression,messy,"worst shopping experience ever, 3 emails and nobody replies. I want to file an official complaint",FEEDBACK,FEEDBACK,0.0010535999972489662,0.0
+ML: TF-IDF + logistic regression,messy,"hey so i bought a lamp last month and it flickers now, also my account still shows the old email even tho i changed it. which one do i even ask about first lol",REFUND,ACCOUNT,0.0009613999973225873,0.0
+ML: TF-IDF + logistic regression,messy,Good afternoon. I recently received an order that was missing one of the three items I paid for. The packing slip lists all three. Please advise how to get the missing item or a refund for it.,REFUND,ORDER,0.001291000000492204,0.0
+ML: TF-IDF + logistic regression,messy,wat r ur delivery options n prices,DELIVERY,DELIVERY,0.0009927999999490567,0.0
+Claude Haiku 5.5,clean,editing standard  account,ACCOUNT,ACCOUNT,1.6834972999968159,7.26e-05
+Claude Haiku 5.5,clean,update details on {{Account Type}} account,ACCOUNT,ACCOUNT,1.1314159000030486,7.32e-05
+Claude Haiku 5.5,clean,i dont know how i can change to tye {{Account Type}} account,ACCOUNT,ACCOUNT,0.957187400003022,7.4e-05
+Claude Haiku 5.5,clean,I'm  trying to notify of errors with registrations,ACCOUNT,ACCOUNT,1.0520337999987532,7.360000000000001e-05
+Claude Haiku 5.5,clean,could you help me check the status of my restitution?,REFUND,REFUND,1.0229709000013827,7.18e-05
+Claude Haiku 5.5,clean,how can I order several goddamn articles?,ORDER,ORDER,0.9865640000025451,7.170000000000001e-05
+Claude Haiku 5.5,clean,where to request a rebate,REFUND,REFUND,1.048733200001152,7.120000000000001e-05
+Claude Haiku 5.5,clean,help me to see in what situations can i request a refund,REFUND,REFUND,1.1693620000005467,7.19e-05
+Claude Haiku 5.5,clean,can you help me lodging a complaint against your company?,FEEDBACK,FEEDBACK,1.0792862000016612,7.35e-05
+Claude Haiku 5.5,clean,wanna chevk the invoices from 8 years ago how could i do it,INVOICE,INVOICE,1.0298034000006737,7.32e-05
+Claude Haiku 5.5,clean,assistance submitting another delivery address,SHIPPING,SHIPPING,1.1934548999997787,7.26e-05
+Claude Haiku 5.5,clean,help me talking to customer service,CONTACT,CONTACT,1.0737349999981234,7.18e-05
+Claude Haiku 5.5,clean,I want assistance to create a freemium account,ACCOUNT,ACCOUNT,0.9562200000000303,7.32e-05
+Claude Haiku 5.5,clean,correct data on freemium account,ACCOUNT,ACCOUNT,1.0473014000017429,7.28e-05
+Claude Haiku 5.5,clean,is there a way to send a review for ur services,FEEDBACK,FEEDBACK,0.9987459000003582,7.32e-05
+Claude Haiku 5.5,clean,"I have to check what payment methods are accepted, help me",PAYMENT,PAYMENT,0.624503499999264,7.310000000000002e-05
+Claude Haiku 5.5,clean,where do i get an compensation of money,REFUND,REFUND,1.0810815000004368,7.15e-05
+Claude Haiku 5.5,clean,i want help talking with an operator,CONTACT,CONTACT,0.8752117000003636,7.19e-05
+Claude Haiku 5.5,clean,want help to give a quick look at invoice #12588,INVOICE,INVOICE,1.0244550999996136,7.25e-05
+Claude Haiku 5.5,clean,I need to remove a standard account,ACCOUNT,ACCOUNT,1.0990841000020737,7.290000000000001e-05
+Claude Haiku 5.5,clean,I need to remove several bloody articles from order {{Order Number}},ORDER,ORDER,0.5845584999988205,7.26e-05
+Claude Haiku 5.5,clean,I have  to notify of problems with a registration,ACCOUNT,ACCOUNT,1.0397045999998227,7.329999999999999e-05
+Claude Haiku 5.5,clean,where do I check what payment options you accept?,PAYMENT,PAYMENT,1.0560003999999026,7.27e-05
+Claude Haiku 5.5,clean,seed under which circumstances can I ask for a refund,REFUND,REFUND,0.9921160000012605,7.21e-05
+Claude Haiku 5.5,clean,reset the PIN code of my user,ACCOUNT,ACCOUNT,1.0385504999976547,7.3e-05
+Claude Haiku 5.5,clean,I call to makle a customer claim against your business,FEEDBACK,FEEDBACK,1.126995700000407,7.329999999999999e-05
+Claude Haiku 5.5,clean,supportsetting a new shipping address up,SHIPPING,SHIPPING,1.0574496999979601,7.27e-05
+Claude Haiku 5.5,clean,how do I retrieve the password of my account?,ACCOUNT,ACCOUNT,1.1180443999983254,7.329999999999999e-05
+Claude Haiku 5.5,clean,how do i check at what time i can call  customer service,CONTACT,CONTACT,1.0222881000008783,7.240000000000001e-05
+Claude Haiku 5.5,clean,help to sign up to your company newsleyter,SUBSCRIPTION,SUBSCRIPTION,1.057135199996992,7.48e-05
+Claude Haiku 5.5,clean,I have to inform of issues with a registration,ACCOUNT,ACCOUNT,0.5730355999985477,7.32e-05
+Claude Haiku 5.5,clean,help me to speak with customer assistance,CONTACT,CONTACT,1.0448217999983171,7.21e-05
+Claude Haiku 5.5,clean,"I have to check when will my package arrive, help me",DELIVERY,DELIVERY,1.1029400999977952,7.290000000000001e-05
+Claude Haiku 5.5,clean,i need help to check how long it takes for my item to arrive,DELIVERY,DELIVERY,1.1246997999987798,7.32e-05
+Claude Haiku 5.5,clean,i want assistance seeing ur avbailable payment options,PAYMENT,PAYMENT,1.1540753000008408,7.32e-05
+Claude Haiku 5.5,clean,how can I see the early exit penalies?,CANCEL,CANCEL,1.0234682000009343,7.22e-05
+Claude Haiku 5.5,clean,need help to check in which cases can i ask to be refunded,REFUND,REFUND,1.0338453000003938,7.22e-05
+Claude Haiku 5.5,clean,trouble setting up my secondarydelivery address,SHIPPING,SHIPPING,1.0873299000013503,7.3e-05
+Claude Haiku 5.5,clean,"I need to see when will my package arrive, how do I do it?",DELIVERY,ORDER,1.1209984000015538,7.23e-05
+Claude Haiku 5.5,clean,I try to see in what situations can I request reimbursements,REFUND,REFUND,1.0320685000006051,7.21e-05
+Claude Haiku 5.5,clean,i need information about {{Account Category}} account cancellations,ACCOUNT,CANCEL,0.9744565000000875,7.27e-05
+Claude Haiku 5.5,clean,show me under whcih circumstances can i ask to be refunded,REFUND,REFUND,0.6561454000002414,7.240000000000001e-05
+Claude Haiku 5.5,clean,i do not know what i need to do to remove the {{Account Type}} account,ACCOUNT,ACCOUNT,0.9771298000014212,7.42e-05
+Claude Haiku 5.5,clean,how to use the {{Account Category}} profile?,ACCOUNT,ACCOUNT,1.1148276000021724,7.35e-05
+Claude Haiku 5.5,clean,i have an question about the payment,PAYMENT,PAYMENT,1.1610801999995601,7.23e-05
+Claude Haiku 5.5,clean,can I check the early termination penalty?,CANCEL,CANCEL,0.6722943999993731,7.21e-05
+Claude Haiku 5.5,clean,help to check what shipping options i have,DELIVERY,DELIVERY,0.9354478999994171,7.25e-05
+Claude Haiku 5.5,clean,I try to purchase some items,ORDER,ORDER,1.0138549000002968,7.13e-05
+Claude Haiku 5.5,clean,i want information about a shipping address modification,SHIPPING,SHIPPING,0.5987026000002516,7.26e-05
+Claude Haiku 5.5,clean,correcting data on gold account,ACCOUNT,ACCOUNT,0.6275863000009849,7.28e-05
+Claude Haiku 5.5,clean,i want help subscribing to the newsltter,SUBSCRIPTION,SUBSCRIPTION,1.130076099998405,7.48e-05
+Claude Haiku 5.5,clean,i cannot pay for these product how do i cancel the order,ORDER,ORDER,0.9552905999989889,7.22e-05
+Claude Haiku 5.5,clean,help solving a goddamn error with online payments,PAYMENT,PAYMENT,1.2279353000012634,7.28e-05
+Claude Haiku 5.5,clean,cancel purchase113542617735902,ORDER,ORDER,0.9830658999999287,7.16e-05
+Claude Haiku 5.5,clean,i want help to open a {{Account Category}} account for my dad,ACCOUNT,ACCOUNT,0.932109199999104,7.390000000000001e-05
+Claude Haiku 5.5,clean,i need assistance seeing ur allowed payment options,PAYMENT,PAYMENT,0.7651971000013873,7.310000000000002e-05
+Claude Haiku 5.5,clean,I want help giving a quick look at invoice #85632,INVOICE,INVOICE,1.3174292999974568,7.26e-05
+Claude Haiku 5.5,clean,i dont know what to do to look for the invoice #85632,INVOICE,INVOICE,1.3104673999987426,7.27e-05
+Claude Haiku 5.5,clean,updating premium accojnt,ACCOUNT,ACCOUNT,1.175699600000371,7.28e-05
+Claude Haiku 5.5,clean,how could I edit my damn user?,ACCOUNT,ACCOUNT,1.043244100001175,7.3e-05
+Claude Haiku 5.5,clean,help to see if there is anything wrong with the refund,REFUND,REFUND,0.9816511000026367,7.2e-05
+Claude Haiku 5.5,clean,want help reporting issues with online payments,PAYMENT,PAYMENT,1.0178613999996742,7.26e-05
+Claude Haiku 5.5,clean,i dont know how to take a quick look at the bill #12588,INVOICE,INVOICE,0.9821658000000753,7.28e-05
+Claude Haiku 5.5,clean,I need ehlp seeing the termination fees,CANCEL,CANCEL,0.98788710000008,7.240000000000001e-05
+Claude Haiku 5.5,clean,i need assistance checking my  invoice from {{Person Name}},INVOICE,INVOICE,1.0536183999975037,7.310000000000002e-05
+Claude Haiku 5.5,clean,where is order {{Order Number}}?,ORDER,ORDER,1.0800530000014987,7.170000000000001e-05
+Claude Haiku 5.5,clean,talk with customer service,CONTACT,CONTACT,1.0888381000004301,7.16e-05
+Claude Haiku 5.5,clean,I don't know how to get in touch with customer assistance,CONTACT,CONTACT,1.032670099997631,7.26e-05
+Claude Haiku 5.5,clean,assistyance to file a damn claim against ur organization,FEEDBACK,FEEDBACK,0.6414043000004312,7.360000000000001e-05
+Claude Haiku 5.5,clean,I want assistance entering my delivery address,SHIPPING,SHIPPING,1.0586790999986988,7.27e-05
+Claude Haiku 5.5,clean,i have got to create a platinum account how can i do it,ACCOUNT,ACCOUNT,0.9447943000013765,7.35e-05
+Claude Haiku 5.5,clean,wanna see ur refund polcy,REFUND,REFUND,1.1219622999997227,7.16e-05
+Claude Haiku 5.5,clean,i have to check in what situatins can i ask to be reimbursed,REFUND,REFUND,0.9757790000003297,7.25e-05
+Claude Haiku 5.5,clean,where to change the address,SHIPPING,SHIPPING,0.950827599997865,7.2e-05
+Claude Haiku 5.5,clean,help receiving ur corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,1.111061099996732,7.48e-05
+Claude Haiku 5.5,clean,is it possible to change to the {{Account Category}} account,ACCOUNT,ACCOUNT,0.9198496000026353,7.37e-05
+Claude Haiku 5.5,clean,how to purchase some articles?,ORDER,ORDER,0.9716384000021208,7.14e-05
+Claude Haiku 5.5,clean,i want assistance to write an opinion about a service,FEEDBACK,FEEDBACK,1.0245161999991979,7.340000000000001e-05
+Claude Haiku 5.5,clean,i call to leave some feedack,FEEDBACK,FEEDBACK,1.0541479000021354,7.290000000000001e-05
+Claude Haiku 5.5,clean,i try to seehow long it takes for my package to arrive,DELIVERY,DELIVERY,1.1621396000009554,7.32e-05
+Claude Haiku 5.5,clean,want help to see the shipping options,DELIVERY,DELIVERY,1.181327300000703,7.240000000000001e-05
+Claude Haiku 5.5,clean,i want assistance checking how soon can i expect the item,DELIVERY,DELIVERY,0.6339186000004702,7.310000000000002e-05
+Claude Haiku 5.5,clean,"I have got to list the payment modalities, help mne",PAYMENT,PAYMENT,0.9923354000020481,7.3e-05
+Claude Haiku 5.5,clean,could I see your reimbursement policy?,REFUND,REFUND,1.1546839000002365,7.170000000000001e-05
+Claude Haiku 5.5,clean,how can i tfack purchase {{Order Number}},ORDER,ORDER,1.131204000001162,7.22e-05
+Claude Haiku 5.5,clean,check the bill from {{Person Name}},INVOICE,INVOICE,0.8914170000025479,7.23e-05
+Claude Haiku 5.5,clean,I don't know how I could oen a premium account for my fiance,ACCOUNT,ACCOUNT,1.040399499997875,7.379999999999999e-05
+Claude Haiku 5.5,clean,do ya ship toFinland,DELIVERY,DELIVERY,1.043705800002499,7.240000000000001e-05
+Claude Haiku 5.5,clean,can you help me to list your paymnet modalities?,PAYMENT,PAYMENT,1.1572030000024824,7.3e-05
+Claude Haiku 5.5,clean,reporting issues with payments,PAYMENT,PAYMENT,1.1211532999986957,7.23e-05
+Claude Haiku 5.5,clean,I'm trying to speak with an assistant,CONTACT,CONTACT,1.1070048000001407,7.23e-05
+Claude Haiku 5.5,clean,i need help seeingwhen will my package arrive,DELIVERY,DELIVERY,1.0482627999990655,7.3e-05
+Claude Haiku 5.5,clean,I need help to inform of a problem with payments,PAYMENT,PAYMENT,0.9084321999980602,7.28e-05
+Claude Haiku 5.5,clean,I do not know what I need to do to receive reimbursemenrs,REFUND,REFUND,1.0623694000023534,7.25e-05
+Claude Haiku 5.5,clean,i do not know what i need to do to download my bill #00108,INVOICE,INVOICE,1.1262449999994715,7.27e-05
+Claude Haiku 5.5,clean,help deleting some items from order {{Order Number}},ORDER,ORDER,0.6561333999998169,7.21e-05
+Claude Haiku 5.5,clean,I don't know how I can check what shipping options you offer,DELIVERY,DELIVERY,0.9685435000028519,7.310000000000002e-05
+Claude Haiku 5.5,clean,I have to  inform of sign-up problems,ACCOUNT,ACCOUNT,0.6007432000005792,7.329999999999999e-05
+Claude Haiku 5.5,clean,are there early termination fees?,CANCEL,CANCEL,1.0033199999998033,7.18e-05
+Claude Haiku 5.5,clean,help making a consumer claim against your organization,FEEDBACK,FEEDBACK,1.1676865000008547,7.32e-05
+Claude Haiku 5.5,clean,is it possible to see the available pyment options,PAYMENT,PAYMENT,1.0309207999998762,7.27e-05
+Claude Haiku 5.5,clean,problems with cancelling purchase {{Order Number}},ORDER,ORDER,1.0127882999986468,7.23e-05
+Claude Haiku 5.5,clean,I cannot recover my user PIN,ACCOUNT,ACCOUNT,1.0150561000009475,7.310000000000002e-05
+Claude Haiku 5.5,clean,i dont know how i can enter a secondary shipping address,SHIPPING,SHIPPING,1.050148199999967,7.32e-05
+Claude Haiku 5.5,clean,assistance to report troubles with payments,PAYMENT,PAYMENT,0.9962247000003117,7.26e-05
+Claude Haiku 5.5,clean,need assistance to set my secondary delivery address up,SHIPPING,SHIPPING,1.0823404000002483,7.3e-05
+Claude Haiku 5.5,clean,I don't know how I can camcel purchase {{Order Number}},ORDER,ORDER,1.0229164000011224,7.26e-05
+Claude Haiku 5.5,clean,I need help to call customer assistance,CONTACT,CONTACT,0.9810894999973243,7.2e-05
+Claude Haiku 5.5,clean,I need help to sign up to your company newsletter,SUBSCRIPTION,SUBSCRIPTION,1.117153800001688,7.49e-05
+Claude Haiku 5.5,clean,I do not know how to download the bill #85632,INVOICE,INVOICE,0.9746408999999403,7.23e-05
+Claude Haiku 5.5,clean,what do I need to do to order a few of your product?,ORDER,ORDER,1.0877053000003798,7.19e-05
+Claude Haiku 5.5,clean,want help to subscribe to your company newsletter,SUBSCRIPTION,SUBSCRIPTION,1.040221899998869,7.49e-05
+Claude Haiku 5.5,clean,help me speak with somebody,CONTACT,CONTACT,0.9202025000013236,7.18e-05
+Claude Haiku 5.5,clean,want assistance to update my shipping address,SHIPPING,SHIPPING,1.1354792000020097,7.26e-05
+Claude Haiku 5.5,clean,assistance lodging a customer claim,FEEDBACK,FEEDBACK,1.0685431999991124,7.310000000000002e-05
+Claude Haiku 5.5,clean,how can i see order {{Order Number}} status,ORDER,ORDER,1.3175394000027154,7.19e-05
+Claude Haiku 5.5,clean,I am trying to notify of problems with onine payments,PAYMENT,PAYMENT,0.9630646000005072,7.3e-05
+Claude Haiku 5.5,clean,I do not know what I have to do to download the bill #37777,INVOICE,INVOICE,1.0595057999998971,7.27e-05
+Claude Haiku 5.5,clean,"I can't remembner my pass, can you help me to retrieve it?",ACCOUNT,ACCOUNT,1.1921249000006355,7.410000000000001e-05
+Claude Haiku 5.5,clean,where could I file a damn claim against your business?,FEEDBACK,FEEDBACK,1.03672170000209,7.329999999999999e-05
+Claude Haiku 5.5,clean,correct details on pro account,ACCOUNT,ACCOUNT,0.9747379999971599,7.27e-05
+Claude Haiku 5.5,clean,I'm trying to find information about  modifying the address,SHIPPING,SHIPPING,0.9933010999993712,7.3e-05
+Claude Haiku 5.5,clean,i have got to obtain an reimbursement of money,REFUND,REFUND,1.0431033999993815,7.2e-05
+Claude Haiku 5.5,clean,create {{Account Category}} account for wife,ACCOUNT,ACCOUNT,1.0120702000021993,7.329999999999999e-05
+Claude Haiku 5.5,clean,i dont know what i have to do to see the rebate status,REFUND,REFUND,1.0857441000007384,7.21e-05
+Claude Haiku 5.5,clean,I have an issue modifying the bloody address,SHIPPING,SHIPPING,1.0094645999997738,7.28e-05
+Claude Haiku 5.5,clean,I need assistance checking how soon can I expect my delivery,DELIVERY,DELIVERY,1.3966477000030864,7.329999999999999e-05
+Claude Haiku 5.5,clean,can uhelp me to speak with a person,CONTACT,CONTACT,1.0861880999982532,7.22e-05
+Claude Haiku 5.5,clean,where do I submit feedback about a product?,FEEDBACK,FEEDBACK,0.9958157000000938,7.32e-05
+Claude Haiku 5.5,clean,checking early exit fee,CANCEL,CANCEL,0.9876597000002221,7.170000000000001e-05
+Claude Haiku 5.5,clean,there is an error trying to update my address,SHIPPING,SHIPPING,1.3273208999999042,7.25e-05
+Claude Haiku 5.5,clean,I want assistance modifying my shippimg address,SHIPPING,SHIPPING,1.0950164000023506,7.290000000000001e-05
+Claude Haiku 5.5,clean,wann open a premium account how can i do it,ACCOUNT,ACCOUNT,1.0640158999995037,7.32e-05
+Claude Haiku 5.5,clean,assistance with cancelling pucrhase {{Order Number}},ORDER,ORDER,0.9018025000004855,7.26e-05
+Claude Haiku 5.5,clean,can uhelp me change the data on my profile,ACCOUNT,ACCOUNT,1.224934600002598,7.329999999999999e-05
+Claude Haiku 5.5,clean,"I have to shop an article, I need help",ORDER,ORDER,1.2185189000010723,7.16e-05
+Claude Haiku 5.5,clean,i dont know what i have to do to track the restitution,REFUND,REFUND,1.077391799997713,7.2e-05
+Claude Haiku 5.5,clean,do you have a method to send some feedback for a product ?,FEEDBACK,FEEDBACK,1.3253788000001805,7.360000000000001e-05
+Claude Haiku 5.5,clean,i dont know what i need to do to purchase some products,ORDER,ORDER,0.963691299999482,7.2e-05
+Claude Haiku 5.5,clean,want help seeing how soon can i expect the parcel,DELIVERY,DELIVERY,0.9457216000009794,7.310000000000002e-05
+Claude Haiku 5.5,clean,I have a question about a forgotten access key,ACCOUNT,ACCOUNT,1.1466313999990234,7.32e-05
+Claude Haiku 5.5,clean,I don't kmow how I can make a claim,FEEDBACK,FEEDBACK,1.7187707999983104,7.329999999999999e-05
+Claude Haiku 5.5,clean,correct info onpro account,ACCOUNT,ACCOUNT,1.110502899999119,7.27e-05
+Claude Haiku 5.5,clean,how do I look for bill #12588?,INVOICE,INVOICE,1.1083687999998801,7.21e-05
+Claude Haiku 5.5,clean,"I no longer need the bloody {{Account Type}} account, can I remove it?",ACCOUNT,ACCOUNT,1.1839897000027122,7.45e-05
+Claude Haiku 5.5,clean,how to use the pro profile,ACCOUNT,ACCOUNT,1.1626240000005055,7.28e-05
+Claude Haiku 5.5,clean,remove item from order {{Order Number}},ORDER,ORDER,1.0192592999992485,7.18e-05
+Claude Haiku 5.5,clean,helpme seeing the early exit fee,CANCEL,CANCEL,1.099931499997183,7.22e-05
+Claude Haiku 5.5,clean,can I report a problem with a signup?,ACCOUNT,ACCOUNT,0.9634423999996216,7.310000000000002e-05
+Claude Haiku 5.5,clean,what do i have to do to notify of a registration problem,ACCOUNT,ACCOUNT,1.0804666000003635,7.35e-05
+Claude Haiku 5.5,clean,where to request compensations of money?,REFUND,REFUND,1.51723530000163,0.0001144
+Claude Haiku 5.5,clean,I don't know what I have to do to chat with an operator,CONTACT,CONTACT,1.349504400001024,7.26e-05
+Claude Haiku 5.5,clean,how can i check the current status of my compensation,REFUND,REFUND,1.5159266000009666,7.170000000000001e-05
+Claude Haiku 5.5,clean,i have issues trying to modify my shipping address,SHIPPING,SHIPPING,0.9629000999993877,7.290000000000001e-05
+Claude Haiku 5.5,clean,i need assistance leaving a review about ur company,FEEDBACK,FEEDBACK,1.1572831999983464,7.340000000000001e-05
+Claude Haiku 5.5,clean,I have got to cancel order {{Order Number}},ORDER,ORDER,1.2583316000018385,7.21e-05
+Claude Haiku 5.5,clean,I need asisstance unsubscribing from your newsletter,SUBSCRIPTION,SUBSCRIPTION,1.30637249999927,7.53e-05
+Claude Haiku 5.5,clean,i have to check the status of order {{Order Number}},ORDER,ORDER,1.0018167999987782,7.21e-05
+Claude Haiku 5.5,clean,I want assistance downloading boll #37777,INVOICE,INVOICE,0.969197799997346,7.23e-05
+Claude Haiku 5.5,clean,help me solve a trouble with online payments,PAYMENT,PAYMENT,1.0765490000012505,7.27e-05
+Claude Haiku 5.5,clean,how do i see at what time customer support availabl is,CONTACT,CONTACT,1.0056602000004204,7.240000000000001e-05
+Claude Haiku 5.5,clean,"I want to track my rebate, I need assistance",REFUND,REFUND,0.9718138999996881,7.19e-05
+Claude Haiku 5.5,clean,where can i find information about the methods for shipment,DELIVERY,DELIVERY,1.0664907999998832,7.28e-05
+Claude Haiku 5.5,clean,correcting details on premium account,ACCOUNT,ACCOUNT,0.9292112999974051,7.28e-05
+Claude Haiku 5.5,clean,I need help seeing purchase {{Order Number}} current status,ORDER,ORDER,0.9914117000007536,7.240000000000001e-05
+Claude Haiku 5.5,clean,"I want a different damn {{Account Category}} account, help me opening it",ACCOUNT,ACCOUNT,1.0069379000015033,7.410000000000001e-05
+Claude Haiku 5.5,clean,"I have to see order {{Order Number}} current status, help me",ORDER,ORDER,1.0731482000010146,7.23e-05
+Claude Haiku 5.5,clean,were can I leave a review for your services?,FEEDBACK,FEEDBACK,1.0187693999978364,7.310000000000002e-05
+Claude Haiku 5.5,clean,I want help opening a {{Account Category}} account,ACCOUNT,ACCOUNT,0.9831260999999358,7.35e-05
+Claude Haiku 5.5,clean,I need to ese the early exit fee,CANCEL,CANCEL,1.012718699999823,7.21e-05
+Claude Haiku 5.5,clean,want assistance to see in what cases can i request refunds,REFUND,REFUND,0.9909957999989274,7.21e-05
+Claude Haiku 5.5,clean,can I swap some items of purchase {{Order Number}}?,ORDER,ORDER,1.0351971999989473,7.240000000000001e-05
+Claude Haiku 5.5,clean,I have to look for bill #12588,INVOICE,INVOICE,1.0157279999984894,7.2e-05
+Claude Haiku 5.5,clean,can you help me to see the early exit charge?,CANCEL,CANCEL,1.044008599998051,7.23e-05
+Claude Haiku 5.5,clean,I cannot subscribeto the corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,1.0436979000005522,7.52e-05
+Claude Haiku 5.5,clean,is it possible to notify of a problem with a signup?,ACCOUNT,ACCOUNT,1.0252001999979257,7.360000000000001e-05
+Claude Haiku 5.5,clean,contact person,CONTACT,CONTACT,1.0557071999974141,7.13e-05
+Claude Haiku 5.5,clean,I need assitance getting the invoice #00108,INVOICE,INVOICE,1.0092383000010159,7.240000000000001e-05
+Claude Haiku 5.5,clean,I have to see how long it takes for my shipment to arrive,DELIVERY,DELIVERY,1.016094599999633,7.329999999999999e-05
+Claude Haiku 5.5,clean,i cant modify my delivery address,SHIPPING,SHIPPING,0.9470892999997886,7.25e-05
+Claude Haiku 5.5,clean,I want to leave a comment for your services,FEEDBACK,FEEDBACK,0.9340243000006012,7.310000000000002e-05
+Claude Haiku 5.5,clean,I need assistance resetting the PIN of my profile,ACCOUNT,ACCOUNT,1.01015290000214,7.360000000000001e-05
+Claude Haiku 5.5,clean,i want help to report a payment issue,PAYMENT,PAYMENT,0.9726625000002969,7.25e-05
+Claude Haiku 5.5,clean,I want assistance demanding rebates of my money,REFUND,REFUND,1.034995699999854,7.19e-05
+Claude Haiku 5.5,clean,"I have got to make a customer reclamation, how to do it?",FEEDBACK,FEEDBACK,1.0423292000014044,7.379999999999999e-05
+Claude Haiku 5.5,clean,I try to create a pro account for my daughter,ACCOUNT,ACCOUNT,1.0921278000023449,7.329999999999999e-05
+Claude Haiku 5.5,clean,need help speaking with an agent,CONTACT,CONTACT,0.9230389000003925,7.19e-05
+Claude Haiku 5.5,clean,updating info on premium account,ACCOUNT,ACCOUNT,1.0043116000015289,7.27e-05
+Claude Haiku 5.5,clean,how can i submit my shipping address,SHIPPING,SHIPPING,0.9524288000029628,7.25e-05
+Claude Haiku 5.5,clean,where to inform of an issue with a sign-up?,ACCOUNT,ACCOUNT,1.002802299997711,7.35e-05
+Claude Haiku 5.5,clean,help me to unsubscribe to the corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,1.0176693000030355,7.53e-05
+Claude Haiku 5.5,clean,help seeing what hours customer assistance available is,CONTACT,CONTACT,0.9729289999995672,7.240000000000001e-05
+Claude Haiku 5.5,clean,"I made a mistake, I have got to modify purchase {{Order Number}}",ORDER,ORDER,1.0224463999984437,7.290000000000001e-05
+Claude Haiku 5.5,clean,how do I retrieve the password of my user profile?,ACCOUNT,ACCOUNT,1.0016548999992665,7.35e-05
+Claude Haiku 5.5,clean,i dont know what i need to do to download my inovice #00108,INVOICE,INVOICE,1.041219299997465,7.28e-05
+Claude Haiku 5.5,clean,would it be possible to swap an article of order {{Order Number}}?,ORDER,ORDER,1.031654400001571,7.26e-05
+Claude Haiku 5.5,clean,I need to file a consumer claim against your business,FEEDBACK,FEEDBACK,1.0327784000000975,7.329999999999999e-05
+Claude Haiku 5.5,clean,can you help me inform of an problem with sign-up?,ACCOUNT,ACCOUNT,0.9124691999968491,7.360000000000001e-05
+Claude Haiku 5.5,clean,can you help me to speak to customer support?,CONTACT,CONTACT,1.0656703999993624,7.22e-05
+Claude Haiku 5.5,clean,update order {{Order Number}},ORDER,ORDER,0.9980061999995087,7.15e-05
+Claude Haiku 5.5,messy,you charged my card twice this month!!! fix it,PAYMENT,PAYMENT,1.027758399999584,7.3e-05
+Claude Haiku 5.5,messy,"payment keeps failing at checkout, tried 3 different cards. is your site broken or what",PAYMENT,PAYMENT,1.2646683999992092,7.43e-05
+Claude Haiku 5.5,messy,"hi, my bank says the transaction was blocked?? what do i do now, i really need this order",PAYMENT,PAYMENT,1.0576385999993363,7.43e-05
+Claude Haiku 5.5,messy,can i pay with paypal or do u only take cards,PAYMENT,PAYMENT,0.818129700001009,7.3e-05
+Claude Haiku 5.5,messy,is klarna-style pay later thing available or nah,PAYMENT,PAYMENT,1.0914596000002348,7.3e-05
+Claude Haiku 5.5,messy,"the app keeps logging me out every 5 min, super annoying",ACCOUNT,ACCOUNT,0.9740278999997827,7.390000000000001e-05
+Claude Haiku 5.5,messy,forgot my pw and the reset mail never shows up. been waiting an hour,ACCOUNT,ACCOUNT,0.9444737999983772,7.44e-05
+Claude Haiku 5.5,messy,"i want to upgrade to the gold thing, how",ACCOUNT,ACCOUNT,1.3275558000023011,0.0001135
+Claude Haiku 5.5,messy,"pls remove all my data and close my profile, i dont use your shop anymore",ACCOUNT,ACCOUNT,0.9334904000024835,7.43e-05
+Claude Haiku 5.5,messy,"Hello, I have been trying to register for two days now and every time I click the confirm link it says expired. Can someone look into it, thanks",ACCOUNT,ACCOUNT,1.0808913000000757,7.61e-05
+Claude Haiku 5.5,messy,do u ship to bulgaria,DELIVERY,DELIVERY,1.0051738000001933,7.25e-05
+Claude Haiku 5.5,messy,whats the fastest way to get it before saturday? its a birthday present,DELIVERY,DELIVERY,0.7300757999983034,7.360000000000001e-05
+Claude Haiku 5.5,messy,how many days for delivery to germany usually,DELIVERY,DELIVERY,1.1118816000016523,7.27e-05
+Claude Haiku 5.5,messy,can i pick it up from a locker instead of home delivery,DELIVERY,DELIVERY,0.9786486999983026,7.32e-05
+Claude Haiku 5.5,messy,"I moved last week, please make sure my next order goes to the new place",SHIPPING,SHIPPING,0.9940263999997114,7.340000000000001e-05
+Claude Haiku 5.5,messy,"typo in my street name on the order i just made, house number is 14 not 41!!",SHIPPING,SHIPPING,1.0596580999990692,7.390000000000001e-05
+Claude Haiku 5.5,messy,need to add my office as a second adress for deliveries,SHIPPING,SHIPPING,0.9400304999981017,7.3e-05
+Claude Haiku 5.5,messy,how long do I have to send back a jacket I dont like,REFUND,REFUND,0.9437706999997317,7.21e-05
+Claude Haiku 5.5,messy,"returned the shoes 2 weeks ago, still no money back. where is it",REFUND,REFUND,1.0987896999977238,7.28e-05
+Claude Haiku 5.5,messy,"the kettle arrived broken, i want my money back not a replacement",REFUND,REFUND,1.0435828999980004,7.25e-05
+Claude Haiku 5.5,messy,"Hello, I ordered 3 weeks ago and still nothing. If it doesn't come by Friday I want my money back.",REFUND,ORDER,2.15979359999983,0.0001864
+Claude Haiku 5.5,messy,can i get a refund on a gift card,REFUND,REFUND,1.020630600000004,7.16e-05
+Claude Haiku 5.5,messy,"ordered the wrong size, can i still change it? havent got shipping email yet",ORDER,ORDER,1.0092168000010133,7.290000000000001e-05
+Claude Haiku 5.5,messy,where is my parcel?? tracking hasnt moved since monday,ORDER,ORDER,0.997130499999912,7.25e-05
+Claude Haiku 5.5,messy,i want to cancel the order i placed this morning before it ships,ORDER,ORDER,1.0546377999999095,7.23e-05
+Claude Haiku 5.5,messy,"how do i actually buy something, i cant find the checkout button on mobile",ORDER,ORDER,0.921005399999558,7.27e-05
+Claude Haiku 5.5,messy,it says delivered but theres nothing at my door,ORDER,DELIVERY,1.0411806000010984,7.290000000000001e-05
+Claude Haiku 5.5,messy,need an invoice with my company VAT number for accounting,INVOICE,INVOICE,1.01007860000027,7.26e-05
+Claude Haiku 5.5,messy,"the invoice shows the wrong amount, i paid less with a discount code",INVOICE,INVOICE,0.9632675000029849,7.32e-05
+Claude Haiku 5.5,messy,where can i download receipts for my last 3 orders,INVOICE,INVOICE,0.6419483999998192,7.25e-05
+Claude Haiku 5.5,messy,if i quit my annual gold plan now do i have to pay something extra,CANCEL,CANCEL,1.0950255000025209,7.310000000000002e-05
+Claude Haiku 5.5,messy,whats the penalty for ending the yearly membership early,CANCEL,CANCEL,0.999791300000652,7.26e-05
+Claude Haiku 5.5,messy,stop sending me promo emails every day!!,SUBSCRIPTION,SUBSCRIPTION,1.0805521000002045,7.48e-05
+Claude Haiku 5.5,messy,how do i sign up for the newsletter to get the discount code,SUBSCRIPTION,SUBSCRIPTION,0.9958084999998391,7.53e-05
+Claude Haiku 5.5,messy,"I want to speak to a real person, not a bot",CONTACT,CONTACT,1.0205790999971214,7.240000000000001e-05
+Claude Haiku 5.5,messy,what are your phone support hours,CONTACT,CONTACT,1.1423380000014731,7.18e-05
+Claude Haiku 5.5,messy,Is there an email I can write to? the chat doesnt work for me,CONTACT,CONTACT,0.9967901999989408,7.3e-05
+Claude Haiku 5.5,messy,"your courier threw my package over the fence, absolutely unacceptable service",FEEDBACK,FEEDBACK,1.0273334000012255,7.42e-05
+Claude Haiku 5.5,messy,"just wanted to say the support girl yesterday was amazing, thank you",FEEDBACK,FEEDBACK,1.0379415999996127,7.42e-05
+Claude Haiku 5.5,messy,I'd like to leave a review for the blender I bought,FEEDBACK,FEEDBACK,0.9637473000002501,7.360000000000001e-05
+Claude Haiku 5.5,messy,"worst shopping experience ever, 3 emails and nobody replies. I want to file an official complaint",FEEDBACK,FEEDBACK,0.9418073999986518,7.510000000000001e-05
+Claude Haiku 5.5,messy,"hey so i bought a lamp last month and it flickers now, also my account still shows the old email even tho i changed it. which one do i even ask about first lol",REFUND,ACCOUNT,0.8325750000003609,7.670000000000001e-05
+Claude Haiku 5.5,messy,Good afternoon. I recently received an order that was missing one of the three items I paid for. The packing slip lists all three. Please advise how to get the missing item or a refund for it.,REFUND,REFUND,1.482695299997431,0.0001225
+Claude Haiku 5.5,messy,wat r ur delivery options n prices,DELIVERY,DELIVERY,1.111515699998563,7.27e-05
+Local: qwen3:8b (Ollama),clean,editing standard  account,ACCOUNT,ACCOUNT,88.52620070000194,0.0
+Local: qwen3:8b (Ollama),clean,update details on {{Account Type}} account,ACCOUNT,ACCOUNT,3.707853100000648,0.0
+Local: qwen3:8b (Ollama),clean,i dont know how i can change to tye {{Account Type}} account,ACCOUNT,ACCOUNT,0.1965803999992204,0.0
+Local: qwen3:8b (Ollama),clean,I'm  trying to notify of errors with registrations,ACCOUNT,ACCOUNT,0.13065239999923506,0.0
+Local: qwen3:8b (Ollama),clean,could you help me check the status of my restitution?,REFUND,REFUND,0.18509659999836003,0.0
+Local: qwen3:8b (Ollama),clean,how can I order several goddamn articles?,ORDER,ORDER,0.1336193999995885,0.0
+Local: qwen3:8b (Ollama),clean,where to request a rebate,REFUND,REFUND,0.1816084000020055,0.0
+Local: qwen3:8b (Ollama),clean,help me to see in what situations can i request a refund,REFUND,REFUND,0.19445300000006682,0.0
+Local: qwen3:8b (Ollama),clean,can you help me lodging a complaint against your company?,FEEDBACK,FEEDBACK,0.20145620000039344,0.0
+Local: qwen3:8b (Ollama),clean,wanna chevk the invoices from 8 years ago how could i do it,INVOICE,INVOICE,0.14754069999980857,0.0
+Local: qwen3:8b (Ollama),clean,assistance submitting another delivery address,SHIPPING,DELIVERY,0.19350979999944684,0.0
+Local: qwen3:8b (Ollama),clean,help me talking to customer service,CONTACT,CONTACT,0.18021450000014738,0.0
+Local: qwen3:8b (Ollama),clean,I want assistance to create a freemium account,ACCOUNT,ACCOUNT,0.17572409999775118,0.0
+Local: qwen3:8b (Ollama),clean,correct data on freemium account,ACCOUNT,ACCOUNT,0.128233999999793,0.0
+Local: qwen3:8b (Ollama),clean,is there a way to send a review for ur services,FEEDBACK,FEEDBACK,0.20780920000106562,0.0
+Local: qwen3:8b (Ollama),clean,"I have to check what payment methods are accepted, help me",PAYMENT,PAYMENT,0.1883425999985775,0.0
+Local: qwen3:8b (Ollama),clean,where do i get an compensation of money,REFUND,REFUND,0.1869345000013709,0.0
+Local: qwen3:8b (Ollama),clean,i want help talking with an operator,CONTACT,CONTACT,0.17165989999921294,0.0
+Local: qwen3:8b (Ollama),clean,want help to give a quick look at invoice #12588,INVOICE,INVOICE,0.19402739999713958,0.0
+Local: qwen3:8b (Ollama),clean,I need to remove a standard account,ACCOUNT,ACCOUNT,0.12789580000026035,0.0
+Local: qwen3:8b (Ollama),clean,I need to remove several bloody articles from order {{Order Number}},ORDER,ORDER,0.12774720000015805,0.0
+Local: qwen3:8b (Ollama),clean,I have  to notify of problems with a registration,ACCOUNT,ACCOUNT,0.1330102000029001,0.0
+Local: qwen3:8b (Ollama),clean,where do I check what payment options you accept?,PAYMENT,PAYMENT,0.18826020000051358,0.0
+Local: qwen3:8b (Ollama),clean,seed under which circumstances can I ask for a refund,REFUND,REFUND,0.18264179999823682,0.0
+Local: qwen3:8b (Ollama),clean,reset the PIN code of my user,ACCOUNT,ACCOUNT,0.17023989999870537,0.0
+Local: qwen3:8b (Ollama),clean,I call to makle a customer claim against your business,FEEDBACK,FEEDBACK,0.1596176999992167,0.0
+Local: qwen3:8b (Ollama),clean,supportsetting a new shipping address up,SHIPPING,SHIPPING,0.14621819999956642,0.0
+Local: qwen3:8b (Ollama),clean,how do I retrieve the password of my account?,ACCOUNT,ACCOUNT,0.1767096000003221,0.0
+Local: qwen3:8b (Ollama),clean,how do i check at what time i can call  customer service,CONTACT,CONTACT,0.17415120000077877,0.0
+Local: qwen3:8b (Ollama),clean,help to sign up to your company newsleyter,SUBSCRIPTION,SUBSCRIPTION,0.18552319999798783,0.0
+Local: qwen3:8b (Ollama),clean,I have to inform of issues with a registration,ACCOUNT,ACCOUNT,0.12860540000110632,0.0
+Local: qwen3:8b (Ollama),clean,help me to speak with customer assistance,CONTACT,CONTACT,0.1704113999985566,0.0
+Local: qwen3:8b (Ollama),clean,"I have to check when will my package arrive, help me",DELIVERY,DELIVERY,0.19191159999900265,0.0
+Local: qwen3:8b (Ollama),clean,i need help to check how long it takes for my item to arrive,DELIVERY,DELIVERY,0.19111210000119172,0.0
+Local: qwen3:8b (Ollama),clean,i want assistance seeing ur avbailable payment options,PAYMENT,PAYMENT,0.18186830000195187,0.0
+Local: qwen3:8b (Ollama),clean,how can I see the early exit penalies?,CANCEL,CANCEL,0.17436570000063512,0.0
+Local: qwen3:8b (Ollama),clean,need help to check in which cases can i ask to be refunded,REFUND,REFUND,0.19169899999906193,0.0
+Local: qwen3:8b (Ollama),clean,trouble setting up my secondarydelivery address,SHIPPING,DELIVERY,0.18296940000072937,0.0
+Local: qwen3:8b (Ollama),clean,"I need to see when will my package arrive, how do I do it?",DELIVERY,DELIVERY,0.19750510000085342,0.0
+Local: qwen3:8b (Ollama),clean,I try to see in what situations can I request reimbursements,REFUND,REFUND,0.185819199999969,0.0
+Local: qwen3:8b (Ollama),clean,i need information about {{Account Category}} account cancellations,ACCOUNT,ACCOUNT,0.13120709999930114,0.0
+Local: qwen3:8b (Ollama),clean,show me under whcih circumstances can i ask to be refunded,REFUND,REFUND,0.19273539999994682,0.0
+Local: qwen3:8b (Ollama),clean,i do not know what i need to do to remove the {{Account Type}} account,ACCOUNT,ACCOUNT,0.17712599999867962,0.0
+Local: qwen3:8b (Ollama),clean,how to use the {{Account Category}} profile?,ACCOUNT,ACCOUNT,0.13018700000247918,0.0
+Local: qwen3:8b (Ollama),clean,i have an question about the payment,PAYMENT,PAYMENT,0.18927930000063498,0.0
+Local: qwen3:8b (Ollama),clean,can I check the early termination penalty?,CANCEL,CANCEL,0.13166890000138665,0.0
+Local: qwen3:8b (Ollama),clean,help to check what shipping options i have,DELIVERY,SHIPPING,0.1443336000011186,0.0
+Local: qwen3:8b (Ollama),clean,I try to purchase some items,ORDER,ORDER,0.13115869999819552,0.0
+Local: qwen3:8b (Ollama),clean,i want information about a shipping address modification,SHIPPING,SHIPPING,0.14577030000145896,0.0
+Local: qwen3:8b (Ollama),clean,correcting data on gold account,ACCOUNT,ACCOUNT,0.1294763999976567,0.0
+Local: qwen3:8b (Ollama),clean,i want help subscribing to the newsltter,SUBSCRIPTION,SUBSCRIPTION,0.18877150000116671,0.0
+Local: qwen3:8b (Ollama),clean,i cannot pay for these product how do i cancel the order,ORDER,ORDER,0.1276756999977806,0.0
+Local: qwen3:8b (Ollama),clean,help solving a goddamn error with online payments,PAYMENT,PAYMENT,0.18911860000298475,0.0
+Local: qwen3:8b (Ollama),clean,cancel purchase113542617735902,ORDER,ORDER,0.13675959999818588,0.0
+Local: qwen3:8b (Ollama),clean,i want help to open a {{Account Category}} account for my dad,ACCOUNT,ACCOUNT,0.192910200003098,0.0
+Local: qwen3:8b (Ollama),clean,i need assistance seeing ur allowed payment options,PAYMENT,PAYMENT,0.18537060000016936,0.0
+Local: qwen3:8b (Ollama),clean,I want help giving a quick look at invoice #85632,INVOICE,INVOICE,0.1472317000007024,0.0
+Local: qwen3:8b (Ollama),clean,i dont know what to do to look for the invoice #85632,INVOICE,INVOICE,0.18994360000215238,0.0
+Local: qwen3:8b (Ollama),clean,updating premium accojnt,ACCOUNT,ACCOUNT,0.16846959999747924,0.0
+Local: qwen3:8b (Ollama),clean,how could I edit my damn user?,ACCOUNT,ACCOUNT,0.18978649999917252,0.0
+Local: qwen3:8b (Ollama),clean,help to see if there is anything wrong with the refund,REFUND,REFUND,0.18436450000081095,0.0
+Local: qwen3:8b (Ollama),clean,want help reporting issues with online payments,PAYMENT,PAYMENT,0.18553869999959716,0.0
+Local: qwen3:8b (Ollama),clean,i dont know how to take a quick look at the bill #12588,INVOICE,INVOICE,0.20426410000072792,0.0
+Local: qwen3:8b (Ollama),clean,I need ehlp seeing the termination fees,CANCEL,CANCEL,0.13113809999777004,0.0
+Local: qwen3:8b (Ollama),clean,i need assistance checking my  invoice from {{Person Name}},INVOICE,INVOICE,0.19196680000095512,0.0
+Local: qwen3:8b (Ollama),clean,where is order {{Order Number}}?,ORDER,ORDER,0.129563300000882,0.0
+Local: qwen3:8b (Ollama),clean,talk with customer service,CONTACT,CONTACT,0.13333010000133072,0.0
+Local: qwen3:8b (Ollama),clean,I don't know how to get in touch with customer assistance,CONTACT,CONTACT,0.17455180000251858,0.0
+Local: qwen3:8b (Ollama),clean,assistyance to file a damn claim against ur organization,FEEDBACK,FEEDBACK,0.15733760000148322,0.0
+Local: qwen3:8b (Ollama),clean,I want assistance entering my delivery address,SHIPPING,DELIVERY,0.1823980000008305,0.0
+Local: qwen3:8b (Ollama),clean,i have got to create a platinum account how can i do it,ACCOUNT,ACCOUNT,0.17644430000291322,0.0
+Local: qwen3:8b (Ollama),clean,wanna see ur refund polcy,REFUND,REFUND,0.18696750000162865,0.0
+Local: qwen3:8b (Ollama),clean,i have to check in what situatins can i ask to be reimbursed,REFUND,REFUND,0.1910080999987258,0.0
+Local: qwen3:8b (Ollama),clean,where to change the address,SHIPPING,SHIPPING,0.1414189000024635,0.0
+Local: qwen3:8b (Ollama),clean,help receiving ur corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,0.1449008000017784,0.0
+Local: qwen3:8b (Ollama),clean,is it possible to change to the {{Account Category}} account,ACCOUNT,ACCOUNT,0.13429630000246107,0.0
+Local: qwen3:8b (Ollama),clean,how to purchase some articles?,ORDER,ORDER,0.12953429999834043,0.0
+Local: qwen3:8b (Ollama),clean,i want assistance to write an opinion about a service,FEEDBACK,FEEDBACK,0.15504560000044876,0.0
+Local: qwen3:8b (Ollama),clean,i call to leave some feedack,FEEDBACK,FEEDBACK,0.1955073999997694,0.0
+Local: qwen3:8b (Ollama),clean,i try to seehow long it takes for my package to arrive,DELIVERY,DELIVERY,0.19417650000104913,0.0
+Local: qwen3:8b (Ollama),clean,want help to see the shipping options,DELIVERY,SHIPPING,0.14581860000180313,0.0
+Local: qwen3:8b (Ollama),clean,i want assistance checking how soon can i expect the item,DELIVERY,DELIVERY,0.18533450000177254,0.0
+Local: qwen3:8b (Ollama),clean,"I have got to list the payment modalities, help mne",PAYMENT,PAYMENT,0.19160510000074282,0.0
+Local: qwen3:8b (Ollama),clean,could I see your reimbursement policy?,REFUND,REFUND,0.1846765999980562,0.0
+Local: qwen3:8b (Ollama),clean,how can i tfack purchase {{Order Number}},ORDER,ORDER,0.1462833999976283,0.0
+Local: qwen3:8b (Ollama),clean,check the bill from {{Person Name}},INVOICE,INVOICE,0.1433705999988888,0.0
+Local: qwen3:8b (Ollama),clean,I don't know how I could oen a premium account for my fiance,ACCOUNT,ACCOUNT,0.19030280000151834,0.0
+Local: qwen3:8b (Ollama),clean,do ya ship toFinland,DELIVERY,DELIVERY,0.18420580000019982,0.0
+Local: qwen3:8b (Ollama),clean,can you help me to list your paymnet modalities?,PAYMENT,PAYMENT,0.1942471000002115,0.0
+Local: qwen3:8b (Ollama),clean,reporting issues with payments,PAYMENT,PAYMENT,0.18464859999949113,0.0
+Local: qwen3:8b (Ollama),clean,I'm trying to speak with an assistant,CONTACT,CONTACT,0.16985370000111288,0.0
+Local: qwen3:8b (Ollama),clean,i need help seeingwhen will my package arrive,DELIVERY,DELIVERY,0.18806120000226656,0.0
+Local: qwen3:8b (Ollama),clean,I need help to inform of a problem with payments,PAYMENT,PAYMENT,0.19017019999955664,0.0
+Local: qwen3:8b (Ollama),clean,I do not know what I need to do to receive reimbursemenrs,REFUND,REFUND,0.19060710000121617,0.0
+Local: qwen3:8b (Ollama),clean,i do not know what i need to do to download my bill #00108,INVOICE,INVOICE,0.20335399999748915,0.0
+Local: qwen3:8b (Ollama),clean,help deleting some items from order {{Order Number}},ORDER,ORDER,0.13249119999818504,0.0
+Local: qwen3:8b (Ollama),clean,I don't know how I can check what shipping options you offer,DELIVERY,DELIVERY,0.19292979999954696,0.0
+Local: qwen3:8b (Ollama),clean,I have to  inform of sign-up problems,ACCOUNT,ACCOUNT,0.12984439999854658,0.0
+Local: qwen3:8b (Ollama),clean,are there early termination fees?,CANCEL,CANCEL,0.13554609999846434,0.0
+Local: qwen3:8b (Ollama),clean,help making a consumer claim against your organization,FEEDBACK,FEEDBACK,0.20532079999975394,0.0
+Local: qwen3:8b (Ollama),clean,is it possible to see the available pyment options,PAYMENT,PAYMENT,0.18525469999804045,0.0
+Local: qwen3:8b (Ollama),clean,problems with cancelling purchase {{Order Number}},ORDER,ORDER,0.12702939999871887,0.0
+Local: qwen3:8b (Ollama),clean,I cannot recover my user PIN,ACCOUNT,ACCOUNT,0.1822623999978532,0.0
+Local: qwen3:8b (Ollama),clean,i dont know how i can enter a secondary shipping address,SHIPPING,SHIPPING,0.1423042999995232,0.0
+Local: qwen3:8b (Ollama),clean,assistance to report troubles with payments,PAYMENT,PAYMENT,0.18958610000117915,0.0
+Local: qwen3:8b (Ollama),clean,need assistance to set my secondary delivery address up,SHIPPING,DELIVERY,0.14685459999964223,0.0
+Local: qwen3:8b (Ollama),clean,I don't know how I can camcel purchase {{Order Number}},ORDER,ORDER,0.1382969000005687,0.0
+Local: qwen3:8b (Ollama),clean,I need help to call customer assistance,CONTACT,CONTACT,0.1741714999989199,0.0
+Local: qwen3:8b (Ollama),clean,I need help to sign up to your company newsletter,SUBSCRIPTION,SUBSCRIPTION,0.1894019000028493,0.0
+Local: qwen3:8b (Ollama),clean,I do not know how to download the bill #85632,INVOICE,INVOICE,0.20493250000072294,0.0
+Local: qwen3:8b (Ollama),clean,what do I need to do to order a few of your product?,ORDER,ORDER,0.1368019000001368,0.0
+Local: qwen3:8b (Ollama),clean,want help to subscribe to your company newsletter,SUBSCRIPTION,SUBSCRIPTION,0.1924260999985563,0.0
+Local: qwen3:8b (Ollama),clean,help me speak with somebody,CONTACT,CONTACT,0.1741251999992528,0.0
+Local: qwen3:8b (Ollama),clean,want assistance to update my shipping address,SHIPPING,SHIPPING,0.1450594000016281,0.0
+Local: qwen3:8b (Ollama),clean,assistance lodging a customer claim,FEEDBACK,FEEDBACK,0.2099616999985301,0.0
+Local: qwen3:8b (Ollama),clean,how can i see order {{Order Number}} status,ORDER,ORDER,0.1315918000000238,0.0
+Local: qwen3:8b (Ollama),clean,I am trying to notify of problems with onine payments,PAYMENT,PAYMENT,0.18827610000153072,0.0
+Local: qwen3:8b (Ollama),clean,I do not know what I have to do to download the bill #37777,INVOICE,INVOICE,0.20778209999843966,0.0
+Local: qwen3:8b (Ollama),clean,"I can't remembner my pass, can you help me to retrieve it?",ACCOUNT,ACCOUNT,0.18160859999989043,0.0
+Local: qwen3:8b (Ollama),clean,where could I file a damn claim against your business?,FEEDBACK,CONTACT,0.18064899999808404,0.0
+Local: qwen3:8b (Ollama),clean,correct details on pro account,ACCOUNT,ACCOUNT,0.13081029999739258,0.0
+Local: qwen3:8b (Ollama),clean,I'm trying to find information about  modifying the address,SHIPPING,SHIPPING,0.14674079999895184,0.0
+Local: qwen3:8b (Ollama),clean,i have got to obtain an reimbursement of money,REFUND,REFUND,0.1922234000012395,0.0
+Local: qwen3:8b (Ollama),clean,create {{Account Category}} account for wife,ACCOUNT,ACCOUNT,0.177382599998964,0.0
+Local: qwen3:8b (Ollama),clean,i dont know what i have to do to see the rebate status,REFUND,REFUND,0.20012349999888102,0.0
+Local: qwen3:8b (Ollama),clean,I have an issue modifying the bloody address,SHIPPING,SHIPPING,0.14321900000140886,0.0
+Local: qwen3:8b (Ollama),clean,I need assistance checking how soon can I expect my delivery,DELIVERY,DELIVERY,0.20216349999827798,0.0
+Local: qwen3:8b (Ollama),clean,can uhelp me to speak with a person,CONTACT,CONTACT,0.1781585000026098,0.0
+Local: qwen3:8b (Ollama),clean,where do I submit feedback about a product?,FEEDBACK,CONTACT,0.17613689999780036,0.0
+Local: qwen3:8b (Ollama),clean,checking early exit fee,CANCEL,CANCEL,0.13044459999946412,0.0
+Local: qwen3:8b (Ollama),clean,there is an error trying to update my address,SHIPPING,SHIPPING,0.1458542000000307,0.0
+Local: qwen3:8b (Ollama),clean,I want assistance modifying my shippimg address,SHIPPING,SHIPPING,0.144872500000929,0.0
+Local: qwen3:8b (Ollama),clean,wann open a premium account how can i do it,ACCOUNT,ACCOUNT,0.1806042999996862,0.0
+Local: qwen3:8b (Ollama),clean,assistance with cancelling pucrhase {{Order Number}},ORDER,ORDER,0.13664559999961057,0.0
+Local: qwen3:8b (Ollama),clean,can uhelp me change the data on my profile,ACCOUNT,ACCOUNT,0.13105569999970612,0.0
+Local: qwen3:8b (Ollama),clean,"I have to shop an article, I need help",ORDER,ORDER,0.14529939999920316,0.0
+Local: qwen3:8b (Ollama),clean,i dont know what i have to do to track the restitution,REFUND,REFUND,0.14901480000116862,0.0
+Local: qwen3:8b (Ollama),clean,do you have a method to send some feedback for a product ?,FEEDBACK,FEEDBACK,0.21657060000143247,0.0
+Local: qwen3:8b (Ollama),clean,i dont know what i need to do to purchase some products,ORDER,ORDER,0.13672130000122706,0.0
+Local: qwen3:8b (Ollama),clean,want help seeing how soon can i expect the parcel,DELIVERY,DELIVERY,0.18876479999744333,0.0
+Local: qwen3:8b (Ollama),clean,I have a question about a forgotten access key,ACCOUNT,ACCOUNT,0.18809440000040922,0.0
+Local: qwen3:8b (Ollama),clean,I don't kmow how I can make a claim,FEEDBACK,FEEDBACK,0.15705639999941923,0.0
+Local: qwen3:8b (Ollama),clean,correct info onpro account,ACCOUNT,ACCOUNT,0.13071909999780473,0.0
+Local: qwen3:8b (Ollama),clean,how do I look for bill #12588?,INVOICE,INVOICE,0.212006100002327,0.0
+Local: qwen3:8b (Ollama),clean,"I no longer need the bloody {{Account Type}} account, can I remove it?",ACCOUNT,ACCOUNT,0.13821250000182772,0.0
+Local: qwen3:8b (Ollama),clean,how to use the pro profile,ACCOUNT,ACCOUNT,0.1396892000011576,0.0
+Local: qwen3:8b (Ollama),clean,remove item from order {{Order Number}},ORDER,ORDER,0.14730270000291057,0.0
+Local: qwen3:8b (Ollama),clean,helpme seeing the early exit fee,CANCEL,CANCEL,0.13959349999640835,0.0
+Local: qwen3:8b (Ollama),clean,can I report a problem with a signup?,ACCOUNT,ACCOUNT,0.20498489999954472,0.0
+Local: qwen3:8b (Ollama),clean,what do i have to do to notify of a registration problem,ACCOUNT,ACCOUNT,0.19311670000024606,0.0
+Local: qwen3:8b (Ollama),clean,where to request compensations of money?,REFUND,REFUND,0.19296879999819794,0.0
+Local: qwen3:8b (Ollama),clean,I don't know what I have to do to chat with an operator,CONTACT,CONTACT,0.2086249999993015,0.0
+Local: qwen3:8b (Ollama),clean,how can i check the current status of my compensation,REFUND,FEEDBACK,0.17980890000035288,0.0
+Local: qwen3:8b (Ollama),clean,i have issues trying to modify my shipping address,SHIPPING,SHIPPING,0.14477029999761726,0.0
+Local: qwen3:8b (Ollama),clean,i need assistance leaving a review about ur company,FEEDBACK,FEEDBACK,0.23118690000046627,0.0
+Local: qwen3:8b (Ollama),clean,I have got to cancel order {{Order Number}},ORDER,ORDER,0.1660706000002392,0.0
+Local: qwen3:8b (Ollama),clean,I need asisstance unsubscribing from your newsletter,SUBSCRIPTION,SUBSCRIPTION,0.24331119999988005,0.0
+Local: qwen3:8b (Ollama),clean,i have to check the status of order {{Order Number}},ORDER,ORDER,0.17290560000037658,0.0
+Local: qwen3:8b (Ollama),clean,I want assistance downloading boll #37777,INVOICE,INVOICE,0.18420689999766182,0.0
+Local: qwen3:8b (Ollama),clean,help me solve a trouble with online payments,PAYMENT,PAYMENT,0.2338954000006197,0.0
+Local: qwen3:8b (Ollama),clean,how do i see at what time customer support availabl is,CONTACT,CONTACT,0.19706560000122408,0.0
+Local: qwen3:8b (Ollama),clean,"I want to track my rebate, I need assistance",REFUND,REFUND,0.20594189999974333,0.0
+Local: qwen3:8b (Ollama),clean,where can i find information about the methods for shipment,DELIVERY,SHIPPING,0.1590171999996528,0.0
+Local: qwen3:8b (Ollama),clean,correcting details on premium account,ACCOUNT,ACCOUNT,0.22777439999845228,0.0
+Local: qwen3:8b (Ollama),clean,I need help seeing purchase {{Order Number}} current status,ORDER,ORDER,0.16645250000146916,0.0
+Local: qwen3:8b (Ollama),clean,"I want a different damn {{Account Category}} account, help me opening it",ACCOUNT,ACCOUNT,0.17014990000097896,0.0
+Local: qwen3:8b (Ollama),clean,"I have to see order {{Order Number}} current status, help me",ORDER,ORDER,0.17385549999744399,0.0
+Local: qwen3:8b (Ollama),clean,were can I leave a review for your services?,FEEDBACK,FEEDBACK,0.24236430000019027,0.0
+Local: qwen3:8b (Ollama),clean,I want help opening a {{Account Category}} account,ACCOUNT,ACCOUNT,0.18937419999929261,0.0
+Local: qwen3:8b (Ollama),clean,I need to ese the early exit fee,CANCEL,CANCEL,0.18658510000022943,0.0
+Local: qwen3:8b (Ollama),clean,want assistance to see in what cases can i request refunds,REFUND,REFUND,0.20766139999977895,0.0
+Local: qwen3:8b (Ollama),clean,can I swap some items of purchase {{Order Number}}?,ORDER,ORDER,0.14713169999959064,0.0
+Local: qwen3:8b (Ollama),clean,I have to look for bill #12588,INVOICE,INVOICE,0.16158220000215806,0.0
+Local: qwen3:8b (Ollama),clean,can you help me to see the early exit charge?,CANCEL,CANCEL,0.1414721000001009,0.0
+Local: qwen3:8b (Ollama),clean,I cannot subscribeto the corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,0.21837980000054813,0.0
+Local: qwen3:8b (Ollama),clean,is it possible to notify of a problem with a signup?,ACCOUNT,ACCOUNT,0.20305519999965327,0.0
+Local: qwen3:8b (Ollama),clean,contact person,CONTACT,CONTACT,1.5190647000017634,0.0
+Local: qwen3:8b (Ollama),clean,I need assitance getting the invoice #00108,INVOICE,INVOICE,0.20807649999915157,0.0
+Local: qwen3:8b (Ollama),clean,I have to see how long it takes for my shipment to arrive,DELIVERY,DELIVERY,0.21807489999991958,0.0
+Local: qwen3:8b (Ollama),clean,i cant modify my delivery address,SHIPPING,DELIVERY,0.205263300002116,0.0
+Local: qwen3:8b (Ollama),clean,I want to leave a comment for your services,FEEDBACK,FEEDBACK,0.17317389999880106,0.0
+Local: qwen3:8b (Ollama),clean,I need assistance resetting the PIN of my profile,ACCOUNT,ACCOUNT,0.1925472999973863,0.0
+Local: qwen3:8b (Ollama),clean,i want help to report a payment issue,PAYMENT,PAYMENT,0.24020939999900293,0.0
+Local: qwen3:8b (Ollama),clean,I want assistance demanding rebates of my money,REFUND,REFUND,0.23628829999870504,0.0
+Local: qwen3:8b (Ollama),clean,"I have got to make a customer reclamation, how to do it?",FEEDBACK,CONTACT,0.16813949999777833,0.0
+Local: qwen3:8b (Ollama),clean,I try to create a pro account for my daughter,ACCOUNT,ACCOUNT,0.22975960000258056,0.0
+Local: qwen3:8b (Ollama),clean,need help speaking with an agent,CONTACT,CONTACT,0.18928719999894383,0.0
+Local: qwen3:8b (Ollama),clean,updating info on premium account,ACCOUNT,ACCOUNT,0.18895909999992,0.0
+Local: qwen3:8b (Ollama),clean,how can i submit my shipping address,SHIPPING,SHIPPING,0.15483139999923878,0.0
+Local: qwen3:8b (Ollama),clean,where to inform of an issue with a sign-up?,ACCOUNT,ACCOUNT,0.20549789999859058,0.0
+Local: qwen3:8b (Ollama),clean,help me to unsubscribe to the corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,0.2019691999994393,0.0
+Local: qwen3:8b (Ollama),clean,help seeing what hours customer assistance available is,CONTACT,CONTACT,0.18843749999723514,0.0
+Local: qwen3:8b (Ollama),clean,"I made a mistake, I have got to modify purchase {{Order Number}}",ORDER,ORDER,0.14358809999976074,0.0
+Local: qwen3:8b (Ollama),clean,how do I retrieve the password of my user profile?,ACCOUNT,ACCOUNT,0.19270079999841982,0.0
+Local: qwen3:8b (Ollama),clean,i dont know what i need to do to download my inovice #00108,INVOICE,INVOICE,0.23279940000065835,0.0
+Local: qwen3:8b (Ollama),clean,would it be possible to swap an article of order {{Order Number}}?,ORDER,ORDER,0.1461764999985462,0.0
+Local: qwen3:8b (Ollama),clean,I need to file a consumer claim against your business,FEEDBACK,FEEDBACK,0.21833880000122008,0.0
+Local: qwen3:8b (Ollama),clean,can you help me inform of an problem with sign-up?,ACCOUNT,ACCOUNT,0.21232270000109565,0.0
+Local: qwen3:8b (Ollama),clean,can you help me to speak to customer support?,CONTACT,CONTACT,0.18881970000074944,0.0
+Local: qwen3:8b (Ollama),clean,update order {{Order Number}},ORDER,ORDER,0.14099939999869093,0.0
+Local: qwen3:8b (Ollama),messy,you charged my card twice this month!!! fix it,PAYMENT,PAYMENT,0.20661889999973937,0.0
+Local: qwen3:8b (Ollama),messy,"payment keeps failing at checkout, tried 3 different cards. is your site broken or what",PAYMENT,PAYMENT,0.21369029999914346,0.0
+Local: qwen3:8b (Ollama),messy,"hi, my bank says the transaction was blocked?? what do i do now, i really need this order",PAYMENT,ORDER,0.214516599997296,0.0
+Local: qwen3:8b (Ollama),messy,can i pay with paypal or do u only take cards,PAYMENT,PAYMENT,0.20285789999979897,0.0
+Local: qwen3:8b (Ollama),messy,is klarna-style pay later thing available or nah,PAYMENT,PAYMENT,0.16035849999752827,0.0
+Local: qwen3:8b (Ollama),messy,"the app keeps logging me out every 5 min, super annoying",ACCOUNT,ACCOUNT,0.15218190000086906,0.0
+Local: qwen3:8b (Ollama),messy,forgot my pw and the reset mail never shows up. been waiting an hour,ACCOUNT,ACCOUNT,0.21200339999995776,0.0
+Local: qwen3:8b (Ollama),messy,"i want to upgrade to the gold thing, how",ACCOUNT,ACCOUNT,0.13914110000041546,0.0
+Local: qwen3:8b (Ollama),messy,"pls remove all my data and close my profile, i dont use your shop anymore",ACCOUNT,ACCOUNT,0.1474199000003864,0.0
+Local: qwen3:8b (Ollama),messy,"Hello, I have been trying to register for two days now and every time I click the confirm link it says expired. Can someone look into it, thanks",ACCOUNT,ACCOUNT,0.2208959000017785,0.0
+Local: qwen3:8b (Ollama),messy,do u ship to bulgaria,DELIVERY,DELIVERY,0.2024989999990794,0.0
+Local: qwen3:8b (Ollama),messy,whats the fastest way to get it before saturday? its a birthday present,DELIVERY,DELIVERY,0.1621190999976534,0.0
+Local: qwen3:8b (Ollama),messy,how many days for delivery to germany usually,DELIVERY,DELIVERY,0.20869089999905555,0.0
+Local: qwen3:8b (Ollama),messy,can i pick it up from a locker instead of home delivery,DELIVERY,DELIVERY,0.20807129999957397,0.0
+Local: qwen3:8b (Ollama),messy,"I moved last week, please make sure my next order goes to the new place",SHIPPING,SHIPPING,0.1674622000027739,0.0
+Local: qwen3:8b (Ollama),messy,"typo in my street name on the order i just made, house number is 14 not 41!!",SHIPPING,ORDER,0.1492417999979807,0.0
+Local: qwen3:8b (Ollama),messy,need to add my office as a second adress for deliveries,SHIPPING,SHIPPING,0.1562009000008402,0.0
+Local: qwen3:8b (Ollama),messy,how long do I have to send back a jacket I dont like,REFUND,REFUND,0.15929730000061681,0.0
+Local: qwen3:8b (Ollama),messy,"returned the shoes 2 weeks ago, still no money back. where is it",REFUND,REFUND,0.21301020000100834,0.0
+Local: qwen3:8b (Ollama),messy,"the kettle arrived broken, i want my money back not a replacement",REFUND,REFUND,0.20875919999889447,0.0
+Local: qwen3:8b (Ollama),messy,"Hello, I ordered 3 weeks ago and still nothing. If it doesn't come by Friday I want my money back.",REFUND,REFUND,0.16314589999819873,0.0
+Local: qwen3:8b (Ollama),messy,can i get a refund on a gift card,REFUND,REFUND,0.2062249000009615,0.0
+Local: qwen3:8b (Ollama),messy,"ordered the wrong size, can i still change it? havent got shipping email yet",ORDER,ORDER,0.1430910999988555,0.0
+Local: qwen3:8b (Ollama),messy,where is my parcel?? tracking hasnt moved since monday,ORDER,ORDER,0.14082959999723244,0.0
+Local: qwen3:8b (Ollama),messy,i want to cancel the order i placed this morning before it ships,ORDER,ORDER,0.14657270000316203,0.0
+Local: qwen3:8b (Ollama),messy,"how do i actually buy something, i cant find the checkout button on mobile",ORDER,ORDER,0.14832989999922574,0.0
+Local: qwen3:8b (Ollama),messy,it says delivered but theres nothing at my door,ORDER,DELIVERY,0.20254099999874597,0.0
+Local: qwen3:8b (Ollama),messy,need an invoice with my company VAT number for accounting,INVOICE,INVOICE,0.15825699999913923,0.0
+Local: qwen3:8b (Ollama),messy,"the invoice shows the wrong amount, i paid less with a discount code",INVOICE,INVOICE,0.1638176000014937,0.0
+Local: qwen3:8b (Ollama),messy,where can i download receipts for my last 3 orders,INVOICE,INVOICE,0.21535669999866514,0.0
+Local: qwen3:8b (Ollama),messy,if i quit my annual gold plan now do i have to pay something extra,CANCEL,CANCEL,0.14681349999955273,0.0
+Local: qwen3:8b (Ollama),messy,whats the penalty for ending the yearly membership early,CANCEL,CANCEL,0.14040810000005877,0.0
+Local: qwen3:8b (Ollama),messy,stop sending me promo emails every day!!,SUBSCRIPTION,SUBSCRIPTION,0.15901819999999134,0.0
+Local: qwen3:8b (Ollama),messy,how do i sign up for the newsletter to get the discount code,SUBSCRIPTION,SUBSCRIPTION,0.2075293000016245,0.0
+Local: qwen3:8b (Ollama),messy,"I want to speak to a real person, not a bot",CONTACT,CONTACT,0.19699420000324608,0.0
+Local: qwen3:8b (Ollama),messy,what are your phone support hours,CONTACT,CONTACT,0.1886701000003086,0.0
+Local: qwen3:8b (Ollama),messy,Is there an email I can write to? the chat doesnt work for me,CONTACT,CONTACT,0.19810080000024755,0.0
+Local: qwen3:8b (Ollama),messy,"your courier threw my package over the fence, absolutely unacceptable service",FEEDBACK,DELIVERY,0.21001279999836697,0.0
+Local: qwen3:8b (Ollama),messy,"just wanted to say the support girl yesterday was amazing, thank you",FEEDBACK,FEEDBACK,0.17691569999806234,0.0
+Local: qwen3:8b (Ollama),messy,I'd like to leave a review for the blender I bought,FEEDBACK,FEEDBACK,0.22962600000028033,0.0
+Local: qwen3:8b (Ollama),messy,"worst shopping experience ever, 3 emails and nobody replies. I want to file an official complaint",FEEDBACK,FEEDBACK,0.22775840000031167,0.0
+Local: qwen3:8b (Ollama),messy,"hey so i bought a lamp last month and it flickers now, also my account still shows the old email even tho i changed it. which one do i even ask about first lol",REFUND,ORDER,0.15359319999697618,0.0
+Local: qwen3:8b (Ollama),messy,Good afternoon. I recently received an order that was missing one of the three items I paid for. The packing slip lists all three. Please advise how to get the missing item or a refund for it.,REFUND,ORDER,0.15233829999851878,0.0
+Local: qwen3:8b (Ollama),messy,wat r ur delivery options n prices,DELIVERY,DELIVERY,0.21174230000178795,0.0
+Claude Opus 5.5,clean,editing standard  account,ACCOUNT,ACCOUNT,1.4955804999990505,0.002904
+Claude Opus 5.5,clean,update details on {{Account Type}} account,ACCOUNT,ACCOUNT,1.2444077999971341,0.002928
+Claude Opus 5.5,clean,i dont know how i can change to tye {{Account Type}} account,ACCOUNT,ACCOUNT,1.1579949000006309,0.00296
+Claude Opus 5.5,clean,I'm  trying to notify of errors with registrations,ACCOUNT,ACCOUNT,1.2659783999988576,0.002944
+Claude Opus 5.5,clean,could you help me check the status of my restitution?,REFUND,REFUND,1.287296000002243,0.002872
+Claude Opus 5.5,clean,how can I order several goddamn articles?,ORDER,ORDER,1.1067355999985011,0.002868
+Claude Opus 5.5,clean,where to request a rebate,REFUND,REFUND,1.4916453000005276,0.002848
+Claude Opus 5.5,clean,help me to see in what situations can i request a refund,REFUND,REFUND,1.1466905000015686,0.002876
+Claude Opus 5.5,clean,can you help me lodging a complaint against your company?,FEEDBACK,FEEDBACK,1.1179503999992448,0.00294
+Claude Opus 5.5,clean,wanna chevk the invoices from 8 years ago how could i do it,INVOICE,INVOICE,1.0463708999996015,0.002928
+Claude Opus 5.5,clean,assistance submitting another delivery address,SHIPPING,SHIPPING,1.1258860000016284,0.002904
+Claude Opus 5.5,clean,help me talking to customer service,CONTACT,CONTACT,1.1408281000003626,0.002872
+Claude Opus 5.5,clean,I want assistance to create a freemium account,ACCOUNT,ACCOUNT,1.193660799999634,0.002928
+Claude Opus 5.5,clean,correct data on freemium account,ACCOUNT,ACCOUNT,1.0871449000005668,0.002912
+Claude Opus 5.5,clean,is there a way to send a review for ur services,FEEDBACK,FEEDBACK,1.0670174999977462,0.002928
+Claude Opus 5.5,clean,"I have to check what payment methods are accepted, help me",PAYMENT,PAYMENT,1.316781900000933,0.002924
+Claude Opus 5.5,clean,where do i get an compensation of money,REFUND,REFUND,1.1876707000010356,0.00286
+Claude Opus 5.5,clean,i want help talking with an operator,CONTACT,CONTACT,1.154717500001425,0.002876
+Claude Opus 5.5,clean,want help to give a quick look at invoice #12588,INVOICE,INVOICE,1.0578767000006337,0.0029
+Claude Opus 5.5,clean,I need to remove a standard account,ACCOUNT,ACCOUNT,1.6240973000021768,0.002916
+Claude Opus 5.5,clean,I need to remove several bloody articles from order {{Order Number}},ORDER,ORDER,1.8399886999977753,0.002904
+Claude Opus 5.5,clean,I have  to notify of problems with a registration,ACCOUNT,ACCOUNT,1.134767200001079,0.002932
+Claude Opus 5.5,clean,where do I check what payment options you accept?,PAYMENT,PAYMENT,1.1058207000023685,0.002908
+Claude Opus 5.5,clean,seed under which circumstances can I ask for a refund,REFUND,REFUND,1.2235868999996455,0.002884
+Claude Opus 5.5,clean,reset the PIN code of my user,ACCOUNT,ACCOUNT,1.3009075000009034,0.00292
+Claude Opus 5.5,clean,I call to makle a customer claim against your business,FEEDBACK,FEEDBACK,1.2279885999996623,0.002932
+Claude Opus 5.5,clean,supportsetting a new shipping address up,SHIPPING,SHIPPING,1.0450246000000334,0.002908
+Claude Opus 5.5,clean,how do I retrieve the password of my account?,ACCOUNT,ACCOUNT,1.0653549000016937,0.002932
+Claude Opus 5.5,clean,how do i check at what time i can call  customer service,CONTACT,CONTACT,1.1234220000005735,0.002896
+Claude Opus 5.5,clean,help to sign up to your company newsleyter,SUBSCRIPTION,SUBSCRIPTION,1.7098723000017344,0.002992
+Claude Opus 5.5,clean,I have to inform of issues with a registration,ACCOUNT,ACCOUNT,1.6086666000010155,0.002928
+Claude Opus 5.5,clean,help me to speak with customer assistance,CONTACT,CONTACT,1.06842830000096,0.002884
+Claude Opus 5.5,clean,"I have to check when will my package arrive, help me",DELIVERY,DELIVERY,1.4182792999999947,0.002916
+Claude Opus 5.5,clean,i need help to check how long it takes for my item to arrive,DELIVERY,DELIVERY,1.2582002000017383,0.002928
+Claude Opus 5.5,clean,i want assistance seeing ur avbailable payment options,PAYMENT,PAYMENT,1.3163799999965704,0.002928
+Claude Opus 5.5,clean,how can I see the early exit penalies?,CANCEL,CANCEL,1.1067135999983293,0.002888
+Claude Opus 5.5,clean,need help to check in which cases can i ask to be refunded,REFUND,REFUND,1.2541314999980386,0.002888
+Claude Opus 5.5,clean,trouble setting up my secondarydelivery address,SHIPPING,SHIPPING,1.0082491000030132,0.00292
+Claude Opus 5.5,clean,"I need to see when will my package arrive, how do I do it?",DELIVERY,ORDER,1.191563700002007,0.002892
+Claude Opus 5.5,clean,I try to see in what situations can I request reimbursements,REFUND,REFUND,1.1635480999975698,0.002884
+Claude Opus 5.5,clean,i need information about {{Account Category}} account cancellations,ACCOUNT,ACCOUNT,1.1201139000004332,0.002948
+Claude Opus 5.5,clean,show me under whcih circumstances can i ask to be refunded,REFUND,REFUND,1.18055049999748,0.002896
+Claude Opus 5.5,clean,i do not know what i need to do to remove the {{Account Type}} account,ACCOUNT,ACCOUNT,1.3036676999981864,0.002968
+Claude Opus 5.5,clean,how to use the {{Account Category}} profile?,ACCOUNT,ACCOUNT,1.1391757000019425,0.00294
+Claude Opus 5.5,clean,i have an question about the payment,PAYMENT,PAYMENT,0.6704755999999179,0.002892
+Claude Opus 5.5,clean,can I check the early termination penalty?,CANCEL,CANCEL,1.1650210999978299,0.002884
+Claude Opus 5.5,clean,help to check what shipping options i have,DELIVERY,DELIVERY,1.162776600001962,0.0029
+Claude Opus 5.5,clean,I try to purchase some items,ORDER,ORDER,1.2077883999991172,0.002852
+Claude Opus 5.5,clean,i want information about a shipping address modification,SHIPPING,SHIPPING,1.1766700000007404,0.002904
+Claude Opus 5.5,clean,correcting data on gold account,ACCOUNT,ACCOUNT,1.2643156000012823,0.002912
+Claude Opus 5.5,clean,i want help subscribing to the newsltter,SUBSCRIPTION,SUBSCRIPTION,1.2746841999978642,0.002992
+Claude Opus 5.5,clean,i cannot pay for these product how do i cancel the order,ORDER,ORDER,1.153420599999663,0.002888
+Claude Opus 5.5,clean,help solving a goddamn error with online payments,PAYMENT,PAYMENT,1.2180540999979712,0.002912
+Claude Opus 5.5,clean,cancel purchase113542617735902,ORDER,ORDER,1.1873852999997325,0.002864
+Claude Opus 5.5,clean,i want help to open a {{Account Category}} account for my dad,ACCOUNT,ACCOUNT,1.7815879999980098,0.002956
+Claude Opus 5.5,clean,i need assistance seeing ur allowed payment options,PAYMENT,PAYMENT,1.2656876999972155,0.002924
+Claude Opus 5.5,clean,I want help giving a quick look at invoice #85632,INVOICE,INVOICE,1.1959249000028649,0.002904
+Claude Opus 5.5,clean,i dont know what to do to look for the invoice #85632,INVOICE,INVOICE,1.1737759999996342,0.002908
+Claude Opus 5.5,clean,updating premium accojnt,ACCOUNT,ACCOUNT,1.4003084000032686,0.002912
+Claude Opus 5.5,clean,how could I edit my damn user?,ACCOUNT,ACCOUNT,1.2123412000000826,0.00292
+Claude Opus 5.5,clean,help to see if there is anything wrong with the refund,REFUND,REFUND,1.1935368999984348,0.00288
+Claude Opus 5.5,clean,want help reporting issues with online payments,PAYMENT,PAYMENT,0.8988012000008894,0.002904
+Claude Opus 5.5,clean,i dont know how to take a quick look at the bill #12588,INVOICE,INVOICE,1.18915829999969,0.002912
+Claude Opus 5.5,clean,I need ehlp seeing the termination fees,CANCEL,CANCEL,1.2231095000024652,0.002896
+Claude Opus 5.5,clean,i need assistance checking my  invoice from {{Person Name}},INVOICE,INVOICE,4.876014699999359,0.002924
+Claude Opus 5.5,clean,where is order {{Order Number}}?,ORDER,ORDER,1.1132455000006303,0.002868
+Claude Opus 5.5,clean,talk with customer service,CONTACT,CONTACT,1.3021168999985093,0.002864
+Claude Opus 5.5,clean,I don't know how to get in touch with customer assistance,CONTACT,CONTACT,1.3045698999994784,0.002904
+Claude Opus 5.5,clean,assistyance to file a damn claim against ur organization,FEEDBACK,FEEDBACK,1.2428824999988137,0.002944
+Claude Opus 5.5,clean,I want assistance entering my delivery address,SHIPPING,SHIPPING,1.27571639999951,0.002908
+Claude Opus 5.5,clean,i have got to create a platinum account how can i do it,ACCOUNT,ACCOUNT,1.2896742000011727,0.00294
+Claude Opus 5.5,clean,wanna see ur refund polcy,REFUND,REFUND,1.209968300001492,0.002864
+Claude Opus 5.5,clean,i have to check in what situatins can i ask to be reimbursed,REFUND,REFUND,1.2138857999998436,0.0029
+Claude Opus 5.5,clean,where to change the address,SHIPPING,SHIPPING,1.2544393999996828,0.00288
+Claude Opus 5.5,clean,help receiving ur corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,1.2795136000022467,0.002992
+Claude Opus 5.5,clean,is it possible to change to the {{Account Category}} account,ACCOUNT,ACCOUNT,1.198523800001567,0.002948
+Claude Opus 5.5,clean,how to purchase some articles?,ORDER,ORDER,1.2716556000013952,0.002856
+Claude Opus 5.5,clean,i want assistance to write an opinion about a service,FEEDBACK,FEEDBACK,1.3227535000005446,0.002936
+Claude Opus 5.5,clean,i call to leave some feedack,FEEDBACK,FEEDBACK,1.3164448999996239,0.002916
+Claude Opus 5.5,clean,i try to seehow long it takes for my package to arrive,DELIVERY,DELIVERY,1.3152714999996533,0.002928
+Claude Opus 5.5,clean,want help to see the shipping options,DELIVERY,DELIVERY,1.13560619999771,0.002896
+Claude Opus 5.5,clean,i want assistance checking how soon can i expect the item,DELIVERY,DELIVERY,1.4083763000016916,0.002924
+Claude Opus 5.5,clean,"I have got to list the payment modalities, help mne",PAYMENT,PAYMENT,1.3014995000012277,0.00292
+Claude Opus 5.5,clean,could I see your reimbursement policy?,REFUND,REFUND,1.206340899996576,0.002868
+Claude Opus 5.5,clean,how can i tfack purchase {{Order Number}},ORDER,ORDER,1.289484100001573,0.002888
+Claude Opus 5.5,clean,check the bill from {{Person Name}},INVOICE,INVOICE,1.210170400001516,0.002892
+Claude Opus 5.5,clean,I don't know how I could oen a premium account for my fiance,ACCOUNT,ACCOUNT,1.3021492999978364,0.002952
+Claude Opus 5.5,clean,do ya ship toFinland,DELIVERY,DELIVERY,1.3057005000009667,0.002896
+Claude Opus 5.5,clean,can you help me to list your paymnet modalities?,PAYMENT,PAYMENT,1.469228900001326,0.00292
+Claude Opus 5.5,clean,reporting issues with payments,PAYMENT,PAYMENT,1.5449879999978293,0.002892
+Claude Opus 5.5,clean,I'm trying to speak with an assistant,CONTACT,CONTACT,1.240055800000846,0.002892
+Claude Opus 5.5,clean,i need help seeingwhen will my package arrive,DELIVERY,ORDER,2.214528500000597,0.00412
+Claude Opus 5.5,clean,I need help to inform of a problem with payments,PAYMENT,PAYMENT,1.1853664999980538,0.002912
+Claude Opus 5.5,clean,I do not know what I need to do to receive reimbursemenrs,REFUND,REFUND,1.2161701000004541,0.0029
+Claude Opus 5.5,clean,i do not know what i need to do to download my bill #00108,INVOICE,INVOICE,2.046344800000952,0.002908
+Claude Opus 5.5,clean,help deleting some items from order {{Order Number}},ORDER,ORDER,1.1947786000018823,0.002884
+Claude Opus 5.5,clean,I don't know how I can check what shipping options you offer,DELIVERY,DELIVERY,4.932936799999879,0.002924
+Claude Opus 5.5,clean,I have to  inform of sign-up problems,ACCOUNT,ACCOUNT,1.1420786999988195,0.002932
+Claude Opus 5.5,clean,are there early termination fees?,CANCEL,CANCEL,5.294087800000852,0.002872
+Claude Opus 5.5,clean,help making a consumer claim against your organization,FEEDBACK,FEEDBACK,1.4067071999998007,0.002928
+Claude Opus 5.5,clean,is it possible to see the available pyment options,PAYMENT,PAYMENT,1.233017500002461,0.002908
+Claude Opus 5.5,clean,problems with cancelling purchase {{Order Number}},ORDER,ORDER,1.3202062000018486,0.002892
+Claude Opus 5.5,clean,I cannot recover my user PIN,ACCOUNT,ACCOUNT,1.2646395999981905,0.002924
+Claude Opus 5.5,clean,i dont know how i can enter a secondary shipping address,SHIPPING,SHIPPING,1.15404579999813,0.002928
+Claude Opus 5.5,clean,assistance to report troubles with payments,PAYMENT,PAYMENT,1.2322438000010152,0.002904
+Claude Opus 5.5,clean,need assistance to set my secondary delivery address up,SHIPPING,SHIPPING,1.370574000000488,0.00292
+Claude Opus 5.5,clean,I don't know how I can camcel purchase {{Order Number}},ORDER,ORDER,1.0844366999990598,0.002904
+Claude Opus 5.5,clean,I need help to call customer assistance,CONTACT,CONTACT,1.1475393000000622,0.00288
+Claude Opus 5.5,clean,I need help to sign up to your company newsletter,SUBSCRIPTION,SUBSCRIPTION,2.9631640999978117,0.002996
+Claude Opus 5.5,clean,I do not know how to download the bill #85632,INVOICE,INVOICE,3.2096358999988297,0.002892
+Claude Opus 5.5,clean,what do I need to do to order a few of your product?,ORDER,ORDER,1.1478668999989168,0.002876
+Claude Opus 5.5,clean,want help to subscribe to your company newsletter,SUBSCRIPTION,SUBSCRIPTION,3.536194100001012,0.002996
+Claude Opus 5.5,clean,help me speak with somebody,CONTACT,CONTACT,1.2912049000005936,0.002872
+Claude Opus 5.5,clean,want assistance to update my shipping address,SHIPPING,SHIPPING,1.350185600000259,0.002904
+Claude Opus 5.5,clean,assistance lodging a customer claim,FEEDBACK,FEEDBACK,1.184856399999262,0.002924
+Claude Opus 5.5,clean,how can i see order {{Order Number}} status,ORDER,ORDER,1.1978975999991235,0.002876
+Claude Opus 5.5,clean,I am trying to notify of problems with onine payments,PAYMENT,PAYMENT,1.1807741000011447,0.00292
+Claude Opus 5.5,clean,I do not know what I have to do to download the bill #37777,INVOICE,INVOICE,1.1857170000002952,0.002908
+Claude Opus 5.5,clean,"I can't remembner my pass, can you help me to retrieve it?",ACCOUNT,ACCOUNT,1.245532800003275,0.002964
+Claude Opus 5.5,clean,where could I file a damn claim against your business?,FEEDBACK,FEEDBACK,1.2278207000017574,0.002932
+Claude Opus 5.5,clean,correct details on pro account,ACCOUNT,ACCOUNT,1.7218084000014642,0.002908
+Claude Opus 5.5,clean,I'm trying to find information about  modifying the address,SHIPPING,SHIPPING,1.1777369999981602,0.00292
+Claude Opus 5.5,clean,i have got to obtain an reimbursement of money,REFUND,REFUND,1.4272337000002153,0.00288
+Claude Opus 5.5,clean,create {{Account Category}} account for wife,ACCOUNT,ACCOUNT,1.3285199999991164,0.002932
+Claude Opus 5.5,clean,i dont know what i have to do to see the rebate status,REFUND,REFUND,1.1656213999995089,0.002884
+Claude Opus 5.5,clean,I have an issue modifying the bloody address,SHIPPING,SHIPPING,1.2515604000000167,0.002912
+Claude Opus 5.5,clean,I need assistance checking how soon can I expect my delivery,DELIVERY,DELIVERY,1.1661308999973699,0.002932
+Claude Opus 5.5,clean,can uhelp me to speak with a person,CONTACT,CONTACT,1.0965280000018538,0.002888
+Claude Opus 5.5,clean,where do I submit feedback about a product?,FEEDBACK,FEEDBACK,1.2090556000002834,0.002928
+Claude Opus 5.5,clean,checking early exit fee,CANCEL,CANCEL,4.876195000000735,0.002868
+Claude Opus 5.5,clean,there is an error trying to update my address,SHIPPING,SHIPPING,2.684639499999321,0.0029
+Claude Opus 5.5,clean,I want assistance modifying my shippimg address,SHIPPING,SHIPPING,1.1183711999983643,0.002916
+Claude Opus 5.5,clean,wann open a premium account how can i do it,ACCOUNT,ACCOUNT,0.8424134999986563,0.002928
+Claude Opus 5.5,clean,assistance with cancelling pucrhase {{Order Number}},ORDER,ORDER,1.1222121999999217,0.002904
+Claude Opus 5.5,clean,can uhelp me change the data on my profile,ACCOUNT,ACCOUNT,1.0158589999991818,0.002932
+Claude Opus 5.5,clean,"I have to shop an article, I need help",ORDER,ORDER,1.248700899999676,0.002864
+Claude Opus 5.5,clean,i dont know what i have to do to track the restitution,REFUND,REFUND,1.1494634000009682,0.00288
+Claude Opus 5.5,clean,do you have a method to send some feedback for a product ?,FEEDBACK,FEEDBACK,1.1105696999984502,0.002944
+Claude Opus 5.5,clean,i dont know what i need to do to purchase some products,ORDER,ORDER,1.348455200000899,0.00288
+Claude Opus 5.5,clean,want help seeing how soon can i expect the parcel,DELIVERY,DELIVERY,1.3274170000004233,0.002924
+Claude Opus 5.5,clean,I have a question about a forgotten access key,ACCOUNT,ACCOUNT,1.2226516000009724,0.002928
+Claude Opus 5.5,clean,I don't kmow how I can make a claim,FEEDBACK,FEEDBACK,1.4360124999984691,0.002932
+Claude Opus 5.5,clean,correct info onpro account,ACCOUNT,ACCOUNT,1.140879300000961,0.002908
+Claude Opus 5.5,clean,how do I look for bill #12588?,INVOICE,INVOICE,1.2014761999998882,0.002884
+Claude Opus 5.5,clean,"I no longer need the bloody {{Account Type}} account, can I remove it?",ACCOUNT,ACCOUNT,1.221950299997843,0.00298
+Claude Opus 5.5,clean,how to use the pro profile,ACCOUNT,ACCOUNT,1.107659400000557,0.002912
+Claude Opus 5.5,clean,remove item from order {{Order Number}},ORDER,ORDER,1.3223623000012594,0.002872
+Claude Opus 5.5,clean,helpme seeing the early exit fee,CANCEL,CANCEL,1.2076037000006181,0.002888
+Claude Opus 5.5,clean,can I report a problem with a signup?,ACCOUNT,ACCOUNT,1.4178690999979153,0.002924
+Claude Opus 5.5,clean,what do i have to do to notify of a registration problem,ACCOUNT,ACCOUNT,1.1478917000022193,0.00294
+Claude Opus 5.5,clean,where to request compensations of money?,REFUND,REFUND,1.155725300002814,0.002856
+Claude Opus 5.5,clean,I don't know what I have to do to chat with an operator,CONTACT,CONTACT,2.5613975999985996,0.002904
+Claude Opus 5.5,clean,how can i check the current status of my compensation,REFUND,REFUND,1.3123648000000685,0.002868
+Claude Opus 5.5,clean,i have issues trying to modify my shipping address,SHIPPING,SHIPPING,1.1518410999997286,0.002916
+Claude Opus 5.5,clean,i need assistance leaving a review about ur company,FEEDBACK,FEEDBACK,1.1754328999995778,0.002936
+Claude Opus 5.5,clean,I have got to cancel order {{Order Number}},ORDER,ORDER,1.4897641999996267,0.002884
+Claude Opus 5.5,clean,I need asisstance unsubscribing from your newsletter,SUBSCRIPTION,SUBSCRIPTION,1.2203606000002765,0.003012
+Claude Opus 5.5,clean,i have to check the status of order {{Order Number}},ORDER,ORDER,1.477362900001026,0.002884
+Claude Opus 5.5,clean,I want assistance downloading boll #37777,INVOICE,INVOICE,1.1062066999984381,0.002892
+Claude Opus 5.5,clean,help me solve a trouble with online payments,PAYMENT,PAYMENT,5.0030101999982435,0.002908
+Claude Opus 5.5,clean,how do i see at what time customer support availabl is,CONTACT,CONTACT,1.3394606000001659,0.002896
+Claude Opus 5.5,clean,"I want to track my rebate, I need assistance",REFUND,REFUND,1.16073459999825,0.002876
+Claude Opus 5.5,clean,where can i find information about the methods for shipment,DELIVERY,DELIVERY,1.195313599997462,0.002912
+Claude Opus 5.5,clean,correcting details on premium account,ACCOUNT,ACCOUNT,1.1757999000001291,0.002912
+Claude Opus 5.5,clean,I need help seeing purchase {{Order Number}} current status,ORDER,ORDER,1.2853131000010762,0.002896
+Claude Opus 5.5,clean,"I want a different damn {{Account Category}} account, help me opening it",ACCOUNT,ACCOUNT,1.1408017999965523,0.002964
+Claude Opus 5.5,clean,"I have to see order {{Order Number}} current status, help me",ORDER,ORDER,1.3489674999982526,0.002892
+Claude Opus 5.5,clean,were can I leave a review for your services?,FEEDBACK,FEEDBACK,1.3031803999983822,0.002924
+Claude Opus 5.5,clean,I want help opening a {{Account Category}} account,ACCOUNT,ACCOUNT,1.099423299998307,0.00294
+Claude Opus 5.5,clean,I need to ese the early exit fee,CANCEL,CANCEL,1.2928907000023173,0.002884
+Claude Opus 5.5,clean,want assistance to see in what cases can i request refunds,REFUND,REFUND,1.25476140000319,0.002884
+Claude Opus 5.5,clean,can I swap some items of purchase {{Order Number}}?,ORDER,ORDER,2.333138099998905,0.002896
+Claude Opus 5.5,clean,I have to look for bill #12588,INVOICE,INVOICE,1.3224590999998327,0.00288
+Claude Opus 5.5,clean,can you help me to see the early exit charge?,CANCEL,CANCEL,1.0366137999990315,0.002892
+Claude Opus 5.5,clean,I cannot subscribeto the corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,1.235161499997048,0.003008
+Claude Opus 5.5,clean,is it possible to notify of a problem with a signup?,ACCOUNT,ACCOUNT,1.2447100999997929,0.002944
+Claude Opus 5.5,clean,contact person,CONTACT,CONTACT,1.273169100000814,0.002852
+Claude Opus 5.5,clean,I need assitance getting the invoice #00108,INVOICE,INVOICE,1.3611009999985981,0.002896
+Claude Opus 5.5,clean,I have to see how long it takes for my shipment to arrive,DELIVERY,DELIVERY,1.287963700000546,0.002932
+Claude Opus 5.5,clean,i cant modify my delivery address,SHIPPING,SHIPPING,1.062713999999687,0.0029
+Claude Opus 5.5,clean,I want to leave a comment for your services,FEEDBACK,FEEDBACK,1.2314308999993955,0.002924
+Claude Opus 5.5,clean,I need assistance resetting the PIN of my profile,ACCOUNT,ACCOUNT,1.2852516000020842,0.002944
+Claude Opus 5.5,clean,i want help to report a payment issue,PAYMENT,PAYMENT,1.141056699998444,0.0029
+Claude Opus 5.5,clean,I want assistance demanding rebates of my money,REFUND,REFUND,1.2430999999996857,0.002876
+Claude Opus 5.5,clean,"I have got to make a customer reclamation, how to do it?",FEEDBACK,FEEDBACK,1.2683139000000665,0.002952
+Claude Opus 5.5,clean,I try to create a pro account for my daughter,ACCOUNT,ACCOUNT,1.206209600000875,0.002932
+Claude Opus 5.5,clean,need help speaking with an agent,CONTACT,CONTACT,5.010029499997472,0.002876
+Claude Opus 5.5,clean,updating info on premium account,ACCOUNT,ACCOUNT,1.2450576000010187,0.002908
+Claude Opus 5.5,clean,how can i submit my shipping address,SHIPPING,SHIPPING,1.2273013000012725,0.0029
+Claude Opus 5.5,clean,where to inform of an issue with a sign-up?,ACCOUNT,ACCOUNT,1.2608562000023085,0.00294
+Claude Opus 5.5,clean,help me to unsubscribe to the corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,1.4675333999985014,0.003012
+Claude Opus 5.5,clean,help seeing what hours customer assistance available is,CONTACT,CONTACT,1.956404599997768,0.002896
+Claude Opus 5.5,clean,"I made a mistake, I have got to modify purchase {{Order Number}}",ORDER,ORDER,1.2306277999996382,0.002916
+Claude Opus 5.5,clean,how do I retrieve the password of my user profile?,ACCOUNT,ACCOUNT,1.259709500001918,0.00294
+Claude Opus 5.5,clean,i dont know what i need to do to download my inovice #00108,INVOICE,INVOICE,1.6154521999997087,0.002912
+Claude Opus 5.5,clean,would it be possible to swap an article of order {{Order Number}}?,ORDER,ORDER,1.169646600003034,0.002904
+Claude Opus 5.5,clean,I need to file a consumer claim against your business,FEEDBACK,FEEDBACK,1.1842666000011377,0.002932
+Claude Opus 5.5,clean,can you help me inform of an problem with sign-up?,ACCOUNT,ACCOUNT,1.2412299999996321,0.002944
+Claude Opus 5.5,clean,can you help me to speak to customer support?,CONTACT,CONTACT,1.1208942999983265,0.002888
+Claude Opus 5.5,clean,update order {{Order Number}},ORDER,ORDER,1.157766200001788,0.00286
+Claude Opus 5.5,messy,you charged my card twice this month!!! fix it,PAYMENT,PAYMENT,1.2338658000007854,0.00292
+Claude Opus 5.5,messy,"payment keeps failing at checkout, tried 3 different cards. is your site broken or what",PAYMENT,PAYMENT,1.1523405999978422,0.002972
+Claude Opus 5.5,messy,"hi, my bank says the transaction was blocked?? what do i do now, i really need this order",PAYMENT,PAYMENT,4.980042800001684,0.002972
+Claude Opus 5.5,messy,can i pay with paypal or do u only take cards,PAYMENT,PAYMENT,1.1750826000024972,0.00292
+Claude Opus 5.5,messy,is klarna-style pay later thing available or nah,PAYMENT,PAYMENT,1.0896420999997645,0.00292
+Claude Opus 5.5,messy,"the app keeps logging me out every 5 min, super annoying",ACCOUNT,ACCOUNT,2.009497899998678,0.002956
+Claude Opus 5.5,messy,forgot my pw and the reset mail never shows up. been waiting an hour,ACCOUNT,ACCOUNT,1.2526137999993807,0.002976
+Claude Opus 5.5,messy,"i want to upgrade to the gold thing, how",ACCOUNT,ACCOUNT,1.294624099999055,0.00294
+Claude Opus 5.5,messy,"pls remove all my data and close my profile, i dont use your shop anymore",ACCOUNT,ACCOUNT,1.1596505000015895,0.002972
+Claude Opus 5.5,messy,"Hello, I have been trying to register for two days now and every time I click the confirm link it says expired. Can someone look into it, thanks",ACCOUNT,ACCOUNT,1.407149799997569,0.003044
+Claude Opus 5.5,messy,do u ship to bulgaria,DELIVERY,DELIVERY,1.1487497000016447,0.0029
+Claude Opus 5.5,messy,whats the fastest way to get it before saturday? its a birthday present,DELIVERY,DELIVERY,0.8459981999985757,0.002944
+Claude Opus 5.5,messy,how many days for delivery to germany usually,DELIVERY,DELIVERY,1.2847417999983008,0.002908
+Claude Opus 5.5,messy,can i pick it up from a locker instead of home delivery,DELIVERY,DELIVERY,1.3853707000016584,0.002928
+Claude Opus 5.5,messy,"I moved last week, please make sure my next order goes to the new place",SHIPPING,SHIPPING,1.392482300001575,0.002936
+Claude Opus 5.5,messy,"typo in my street name on the order i just made, house number is 14 not 41!!",SHIPPING,SHIPPING,1.2959530999978597,0.002956
+Claude Opus 5.5,messy,need to add my office as a second adress for deliveries,SHIPPING,SHIPPING,1.36440660000153,0.00292
+Claude Opus 5.5,messy,how long do I have to send back a jacket I dont like,REFUND,REFUND,1.4529321999980311,0.002884
+Claude Opus 5.5,messy,"returned the shoes 2 weeks ago, still no money back. where is it",REFUND,REFUND,1.1799506999996083,0.002912
+Claude Opus 5.5,messy,"the kettle arrived broken, i want my money back not a replacement",REFUND,REFUND,0.8907801999994263,0.0029
+Claude Opus 5.5,messy,"Hello, I ordered 3 weeks ago and still nothing. If it doesn't come by Friday I want my money back.",REFUND,ORDER,1.2660216999975091,0.002976
+Claude Opus 5.5,messy,can i get a refund on a gift card,REFUND,REFUND,1.2012317000007897,0.002864
+Claude Opus 5.5,messy,"ordered the wrong size, can i still change it? havent got shipping email yet",ORDER,ORDER,1.3671204000020225,0.002916
+Claude Opus 5.5,messy,where is my parcel?? tracking hasnt moved since monday,ORDER,ORDER,1.2708237000006193,0.0029
+Claude Opus 5.5,messy,i want to cancel the order i placed this morning before it ships,ORDER,ORDER,1.490669799997704,0.002892
+Claude Opus 5.5,messy,"how do i actually buy something, i cant find the checkout button on mobile",ORDER,ORDER,1.0929579000003287,0.002908
+Claude Opus 5.5,messy,it says delivered but theres nothing at my door,ORDER,ORDER,1.1590996999984782,0.002876
+Claude Opus 5.5,messy,need an invoice with my company VAT number for accounting,INVOICE,INVOICE,1.1936520999988716,0.002904
+Claude Opus 5.5,messy,"the invoice shows the wrong amount, i paid less with a discount code",INVOICE,INVOICE,1.1725161999966076,0.002928
+Claude Opus 5.5,messy,where can i download receipts for my last 3 orders,INVOICE,INVOICE,1.3276224000001093,0.0029
+Claude Opus 5.5,messy,if i quit my annual gold plan now do i have to pay something extra,CANCEL,CANCEL,1.1755895999995118,0.002924
+Claude Opus 5.5,messy,whats the penalty for ending the yearly membership early,CANCEL,CANCEL,1.107118599997193,0.002904
+Claude Opus 5.5,messy,stop sending me promo emails every day!!,SUBSCRIPTION,SUBSCRIPTION,1.2743393999990076,0.002992
+Claude Opus 5.5,messy,how do i sign up for the newsletter to get the discount code,SUBSCRIPTION,SUBSCRIPTION,1.213302999996813,0.003012
+Claude Opus 5.5,messy,"I want to speak to a real person, not a bot",CONTACT,CONTACT,1.2835816000006162,0.002896
+Claude Opus 5.5,messy,what are your phone support hours,CONTACT,CONTACT,1.2521075000004203,0.002872
+Claude Opus 5.5,messy,Is there an email I can write to? the chat doesnt work for me,CONTACT,CONTACT,1.241131700000551,0.00292
+Claude Opus 5.5,messy,"your courier threw my package over the fence, absolutely unacceptable service",FEEDBACK,FEEDBACK,1.219868200001656,0.002968
+Claude Opus 5.5,messy,"just wanted to say the support girl yesterday was amazing, thank you",FEEDBACK,FEEDBACK,1.3718379000019922,0.002968
+Claude Opus 5.5,messy,I'd like to leave a review for the blender I bought,FEEDBACK,FEEDBACK,1.2801333999996132,0.002944
+Claude Opus 5.5,messy,"worst shopping experience ever, 3 emails and nobody replies. I want to file an official complaint",FEEDBACK,FEEDBACK,1.2063885999996273,0.003004
+Claude Opus 5.5,messy,"hey so i bought a lamp last month and it flickers now, also my account still shows the old email even tho i changed it. which one do i even ask about first lol",REFUND,REFUND,3.268214199997601,0.004168
+Claude Opus 5.5,messy,Good afternoon. I recently received an order that was missing one of the three items I paid for. The packing slip lists all three. Please advise how to get the missing item or a refund for it.,REFUND,REFUND,1.3027074999990873,0.00304
+Claude Opus 5.5,messy,wat r ur delivery options n prices,DELIVERY,DELIVERY,1.6613418000015372,0.002908

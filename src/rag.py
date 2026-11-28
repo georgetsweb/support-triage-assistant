@@ -83,7 +83,10 @@ def draft_reply(ticket, k=3, model=llm.OPUS):
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",
         system=SYSTEM_PROMPT,
-        messages=[{"role": "user", "content": f"<articles>\n{articles_block}\n</articles>\n\n<ticket>\n{ticket}\n</ticket>"}],
+        messages=[{
+            "role": "user",
+            "content": f"<articles>\n{articles_block}\n</articles>\n\n<ticket>\n{ticket}\n</ticket>",
+        }],
     )
     if response.stop_reason == "refusal":
         return {"reply": None, "sources": [], "retrieved": found, "cost": llm.cost(model, response.usage)}
@@ -91,7 +94,9 @@ def draft_reply(ticket, k=3, model=llm.OPUS):
     reply = next(b.text for b in response.content if b.type == "text").strip()
     # Check the citations: every cited title must be one of the articles we actually gave it
     last_line = reply.splitlines()[-1]
-    cited = [t.strip() for t in last_line.removeprefix("Sources:").split(";")] if last_line.startswith("Sources:") else []
+    cited = []
+    if last_line.startswith("Sources:"):
+        cited = [t.strip() for t in last_line.removeprefix("Sources:").split(";")]
     given = {a["title"] for a in found}
     return {
         "reply": reply,
@@ -110,7 +115,7 @@ def evaluate_retrieval():
     ranked = np.argsort(queries @ vectors.T, axis=1)[:, ::-1]
 
     hit1 = hit3 = 0
-    for intent, order in zip(test_df["intent"], ranked):
+    for intent, order in zip(test_df["intent"], ranked, strict=True):
         top = [intent in articles[i]["intents"] for i in order[:3]]
         hit1 += top[0]
         hit3 += any(top)

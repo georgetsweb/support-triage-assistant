@@ -16,3 +16,6 @@ data/tickets.db
 
 # Trained model files
 models/
+
+# Local editor/assistant settings
+.claude/

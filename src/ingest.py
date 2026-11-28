@@ -7,10 +7,13 @@ Safe to re-run: the table is rebuilt from scratch each time.
 import sqlite3
 from pathlib import Path
 
+import pandas as pd
 from datasets import load_dataset
 
 DATASET = "bitext/Bitext-customer-support-llm-chatbot-training-dataset"
 DB_PATH = Path(__file__).resolve().parent.parent / "data" / "tickets.db"
+# Saved model-comparison results (Session 3), so a fresh copy shows them without paying to re-run the LLMs
+PREDICTIONS_CSV = DB_PATH.parent / "predictions.csv"
 
 
 def main():
@@ -27,8 +30,12 @@ def main():
     with sqlite3.connect(DB_PATH) as conn:
         df.to_sql("tickets", conn, if_exists="replace", index=False)
         count = conn.execute("SELECT COUNT(*) FROM tickets").fetchone()[0]
+        print(f"Loaded {count} tickets into {DB_PATH}")
 
-    print(f"Loaded {count} tickets into {DB_PATH}")
+        if PREDICTIONS_CSV.exists():
+            predictions = pd.read_csv(PREDICTIONS_CSV)
+            predictions.to_sql("predictions", conn, if_exists="replace", index=False)
+            print(f"Loaded {len(predictions)} saved model predictions")
 
 
 if __name__ == "__main__":

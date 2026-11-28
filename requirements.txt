@@ -12,3 +12,10 @@ anthropic     # official Claude API client
 python-dotenv # loads the API key from .env
 sentence-transformers  # local, free embeddings for finding help articles
 ollama        # client for the local LLM
+
+# Session 4: API, dashboard, quality checks
+fastapi       # the web API (POST /tickets)
+uvicorn       # server that runs the API
+httpx         # lets tests call the API without starting a server
+streamlit     # the dashboard
+ruff          # linter: checks code style and common mistakes in CI

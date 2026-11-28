@@ -1,0 +1,11 @@
+# Keep secrets and bulky local files out of the image
+.env
+.venv/
+.git/
+.claude/
+__pycache__/
+*.pyc
+data/tickets.db
+data/raw/
+models/
+notebooks/

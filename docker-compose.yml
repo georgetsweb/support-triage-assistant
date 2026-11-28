@@ -1,0 +1,25 @@
+# Start both:  docker compose up --build
+#   API:        http://localhost:8000/docs
+#   Dashboard:  http://localhost:8501
+services:
+  api:
+    build: .
+    image: support-triage
+    ports: ["8000:8000"]
+    env_file:
+      - path: .env        # ANTHROPIC_API_KEY; without it, tickets are classified by the ML model only
+        required: false
+    volumes: ["triage-data:/app/data"]   # shared, so tickets sent to the API show up in the dashboard
+
+  dashboard:
+    image: support-triage
+    depends_on: [api]
+    command: ["streamlit", "run", "dashboard/app.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+    ports: ["8501:8501"]
+    env_file:
+      - path: .env
+        required: false
+    volumes: ["triage-data:/app/data"]
+
+volumes:
+  triage-data:
