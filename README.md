@@ -87,6 +87,22 @@ Optional: `python src/analysis.py` (charts), `python src/rag.py` (retrieval chec
 
 **Tests and lint:** `pytest` and `ruff check .` (also run by GitHub Actions on every push; no API key needed).
 
+**Low-code version (n8n):** the same flow as a visual workflow that calls the API and branches by team.
+
+```bash
+npm install -g n8n                                   # needs Node.js 20+
+n8n import:workflow --input=n8n/ticket_triage_workflow.json
+n8n publish:workflow --id=triageWorkflow01
+n8n start                                            # editor: http://localhost:5678
+```
+
+With the API running on port 8000, send a ticket to the workflow:
+
+```bash
+curl -X POST http://localhost:5678/webhook/new-ticket -H "Content-Type: application/json" \
+     -d '{"message": "i forgot my password and cant log in"}'
+```
+
 ## Project structure
 
 | Path | What it does |
@@ -99,6 +115,7 @@ Optional: `python src/analysis.py` (charts), `python src/rag.py` (retrieval chec
 | `src/pipeline.py` | Classify -> route -> draft -> store |
 | `src/api.py` | FastAPI app |
 | `dashboard/app.py` | Streamlit dashboard |
+| `n8n/` | The same workflow in n8n (low-code), calling the API |
 | `data/kb/` | 22 synthetic help articles |
 | `docs/` | Business case, interview notes, results |
 
@@ -111,4 +128,4 @@ written for this project. No real customer data is used.
 ## Stack
 
 Python, pandas, scikit-learn, SQLite, sentence-transformers, Anthropic Claude API, Ollama, FastAPI, Streamlit,
-Docker, GitHub Actions.
+Docker, GitHub Actions, n8n.

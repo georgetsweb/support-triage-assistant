@@ -273,7 +273,10 @@ Total API spend for Session 3: about **$0.77** of the $5 budget.
   Docker (`.dockerignore`).
 - **CPU-only PyTorch in Docker and CI:** the default install includes GPU libraries worth several GB we don't need.
 - **SQL parameters, never string-pasting** (e.g. `WHERE category = ?`), to avoid SQL injection habits.
-- **Skipped n8n** (low-code automation tool) for now; the API already makes the workflow callable from any tool.
+- **CI (Continuous Integration) is something we wrote, not a GitHub default.** GitHub only runs what's in
+  `.github/workflows/ci.yml`: on every push it starts a fresh Linux machine, installs the project, runs ruff (lint),
+  the 14 tests (no API key, no paid calls) and a Docker build. A red ❌ means something broke; it proves the project
+  works on a clean machine, not just mine.
 
 ### Impact estimate (details in BUSINESS_CASE.md)
 - 10,000 tickets/week × 1.5 min × 95% correct ÷ 60 = **~238 agent hours/week** (~6 FTE of sorting).
@@ -291,5 +294,36 @@ Total API spend for Session 3: about **$0.77** of the $5 budget.
 - **Linter findings:** `zip()` calls now use `strict=True`, so lists of different lengths raise an error instead of
   silently dropping data.
 
+## Add-on: the same workflow in n8n (low-code)
+
+### What was built
+- `n8n/ticket_triage_workflow.json`: a 4-step visual workflow, run on n8n installed locally with npm (free, self-hosted).
+  1. **Webhook "New ticket"**: a URL that receives a ticket (`POST /webhook/new-ticket`), like a web form would send.
+  2. **HTTP Request "Triage API"**: calls our `POST /tickets`, which classifies, routes and drafts.
+  3. **Switch "Route by team"**: five branches, one per team, based on the `team` the API returned.
+  4. **"Post to #channel"** nodes: build the message each team would get (`[NEEDS REVIEW]` prefix when flagged).
+- Tested with 3 tickets: a refund to #returns, a password reset to #accounts, a late package to #orders.
+
+### How it splits the work
+- **Python does the AI** (models, thresholds, RAG). **n8n does the plumbing** (where tickets come from, where results go).
+- The "Post to" nodes only build the message. Swapping them for real Slack, Teams or email nodes, or the webhook for a
+  Gmail or helpdesk trigger, is a change of one node plus a login. No Python changes.
+
+### When low-code is the better choice (talking point)
+- **Better:** connecting systems (email, Slack, CRM, helpdesk) through ready-made connectors; workflows that business
+  users should be able to read and change themselves; quick prototypes to show a team in a day.
+- **Worse:** the core logic (ML, evaluation, thresholds) needs tests, version control and code review; complex logic
+  turns into hard-to-follow spaghetti diagrams; at very high volume you pay in speed and hosting.
+- **The pattern I'd use with a customer:** keep the intelligence in a tested API, let low-code handle integrations.
+  That's exactly how this project is set up.
+
+### Problems hit and how they were fixed (n8n)
+- **No Docker on this PC**, so I installed n8n with npm on the existing Node.js 24 instead.
+- **Building by hand vs importing:** I wrote the workflow as JSON and loaded it with `n8n import:workflow` and
+  `n8n publish:workflow`. That makes it reproducible and keeps it in git, like code.
+- **First webhook call returned 404 "not registered"** although the database showed it registered: the call came while
+  n8n was still starting. Retried a few seconds later and it worked. Lesson: a health check saying "up" doesn't mean
+  every part is ready.
+
 ### Total API spend for the project
-About $0.82 of the $5 budget (Session 3 comparison ~$0.73, reply drafts and pipeline tests ~$0.09).
+About $0.85 of the $5 budget (Session 3 comparison ~$0.73, reply drafts and pipeline tests ~$0.12).

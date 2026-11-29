@@ -1,0 +1,124 @@
+{
+  "id": "triageWorkflow01",
+  "name": "Support ticket triage",
+  "active": false,
+  "settings": { "executionOrder": "v1" },
+  "connections": {
+    "New ticket": { "main": [[{ "node": "Triage API", "type": "main", "index": 0 }]] },
+    "Triage API": { "main": [[{ "node": "Route by team", "type": "main", "index": 0 }]] },
+    "Route by team": {
+      "main": [
+        [{ "node": "Post to #accounts", "type": "main", "index": 0 }],
+        [{ "node": "Post to #orders", "type": "main", "index": 0 }],
+        [{ "node": "Post to #billing", "type": "main", "index": 0 }],
+        [{ "node": "Post to #returns", "type": "main", "index": 0 }],
+        [{ "node": "Post to #customer-care", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "id": "a1000000-0000-4000-8000-000000000001",
+      "name": "New ticket",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 300],
+      "webhookId": "b2000000-0000-4000-8000-000000000001",
+      "parameters": { "httpMethod": "POST", "path": "new-ticket", "responseMode": "lastNode", "options": {} }
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000002",
+      "name": "Triage API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [240, 300],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/tickets",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"message\": {{ JSON.stringify($json.body.message) }},\n  \"draft_reply\": true\n}",
+        "options": {}
+      }
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000003",
+      "name": "Route by team",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [480, 300],
+      "parameters": {
+        "rules": {
+          "values": [
+            { "outputKey": "Accounts & Access", "renameOutput": true, "conditions": { "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict", "version": 2 }, "combinator": "and", "conditions": [{ "id": "c1", "leftValue": "={{ $json.team }}", "rightValue": "Accounts & Access", "operator": { "type": "string", "operation": "equals" } }] } },
+            { "outputKey": "Orders & Delivery", "renameOutput": true, "conditions": { "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict", "version": 2 }, "combinator": "and", "conditions": [{ "id": "c2", "leftValue": "={{ $json.team }}", "rightValue": "Orders & Delivery", "operator": { "type": "string", "operation": "equals" } }] } },
+            { "outputKey": "Billing & Payments", "renameOutput": true, "conditions": { "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict", "version": 2 }, "combinator": "and", "conditions": [{ "id": "c3", "leftValue": "={{ $json.team }}", "rightValue": "Billing & Payments", "operator": { "type": "string", "operation": "equals" } }] } },
+            { "outputKey": "Returns & Refunds", "renameOutput": true, "conditions": { "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict", "version": 2 }, "combinator": "and", "conditions": [{ "id": "c4", "leftValue": "={{ $json.team }}", "rightValue": "Returns & Refunds", "operator": { "type": "string", "operation": "equals" } }] } },
+            { "outputKey": "Customer Care", "renameOutput": true, "conditions": { "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict", "version": 2 }, "combinator": "and", "conditions": [{ "id": "c5", "leftValue": "={{ $json.team }}", "rightValue": "Customer Care", "operator": { "type": "string", "operation": "equals" } }] } }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000011",
+      "name": "Post to #accounts",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [760, 0],
+      "parameters": { "assignments": { "assignments": [
+        { "id": "s11", "name": "channel", "value": "#accounts", "type": "string" },
+        { "id": "s12", "name": "notification", "value": "={{ $json.needs_review ? '[NEEDS REVIEW] ' : '' }}New {{ $json.category }} ticket #{{ $json.id }}: {{ $json.message }}", "type": "string" },
+        { "id": "s13", "name": "draft_reply", "value": "={{ $json.reply }}", "type": "string" }
+      ] }, "options": {} }
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000012",
+      "name": "Post to #orders",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [760, 150],
+      "parameters": { "assignments": { "assignments": [
+        { "id": "s21", "name": "channel", "value": "#orders", "type": "string" },
+        { "id": "s22", "name": "notification", "value": "={{ $json.needs_review ? '[NEEDS REVIEW] ' : '' }}New {{ $json.category }} ticket #{{ $json.id }}: {{ $json.message }}", "type": "string" },
+        { "id": "s23", "name": "draft_reply", "value": "={{ $json.reply }}", "type": "string" }
+      ] }, "options": {} }
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000013",
+      "name": "Post to #billing",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [760, 300],
+      "parameters": { "assignments": { "assignments": [
+        { "id": "s31", "name": "channel", "value": "#billing", "type": "string" },
+        { "id": "s32", "name": "notification", "value": "={{ $json.needs_review ? '[NEEDS REVIEW] ' : '' }}New {{ $json.category }} ticket #{{ $json.id }}: {{ $json.message }}", "type": "string" },
+        { "id": "s33", "name": "draft_reply", "value": "={{ $json.reply }}", "type": "string" }
+      ] }, "options": {} }
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000014",
+      "name": "Post to #returns",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [760, 450],
+      "parameters": { "assignments": { "assignments": [
+        { "id": "s41", "name": "channel", "value": "#returns", "type": "string" },
+        { "id": "s42", "name": "notification", "value": "={{ $json.needs_review ? '[NEEDS REVIEW] ' : '' }}New {{ $json.category }} ticket #{{ $json.id }}: {{ $json.message }}", "type": "string" },
+        { "id": "s43", "name": "draft_reply", "value": "={{ $json.reply }}", "type": "string" }
+      ] }, "options": {} }
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000015",
+      "name": "Post to #customer-care",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [760, 600],
+      "parameters": { "assignments": { "assignments": [
+        { "id": "s51", "name": "channel", "value": "#customer-care", "type": "string" },
+        { "id": "s52", "name": "notification", "value": "={{ $json.needs_review ? '[NEEDS REVIEW] ' : '' }}New {{ $json.category }} ticket #{{ $json.id }}: {{ $json.message }}", "type": "string" },
+        { "id": "s53", "name": "draft_reply", "value": "={{ $json.reply }}", "type": "string" }
+      ] }, "options": {} }
+    }
+  ]
+}
