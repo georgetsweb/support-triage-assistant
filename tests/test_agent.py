@@ -67,7 +67,8 @@ def test_agent_runs_tools_then_submits_a_cited_reply(setup):
     results = fake.requests[1]["messages"][-1]["content"]
     assert [r["tool_use_id"] for r in results] == ["t1", "t2"]
     assert '"Shipped"' in results[0]["content"]
-    assert fake.requests[0]["fallbacks"] == "default"  # Opus gets the safety fallback
+    assert fake.requests[0]["model"] == llm.HAIKU  # the default
+    assert "fallbacks" not in fake.requests[0]  # Haiku has no server-side fallback, so none is sent
 
 
 def test_escalation_flags_the_ticket_for_review(setup):

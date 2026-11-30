@@ -34,9 +34,9 @@ Available as a REST API (`POST /tickets`) and a Streamlit dashboard.
 
 **AI agent mode** (`POST /agent/tickets`, or the switch in the dashboard). Routing stays the same, but instead of
 fixed steps Claude chooses its own tools: look up the order (14 synthetic orders), search the help articles,
-escalate to a human, and submit a cited reply. On 7 test tickets it picked the right tools every time with
-Claude Haiku 5.5 (about $1 per 1,000 tickets); Claude Opus 5.5 costs about $31 per 1,000 and was more careful about
-escalating. Every step is logged, the tools are read-only, and nothing is sent to a customer.
+escalate to a human, and submit a cited reply. It runs on Claude Haiku 5.5, which picked the right tools on all
+7 test tickets for about $1 per 1,000 tickets. Claude Opus 5.5 is one setting away: about $31 per 1,000, and more
+careful about escalating. Every step is logged, the tools are read-only, and nothing is sent to a customer.
 
 ## Results
 
@@ -90,7 +90,7 @@ streamlit run dashboard/app.py # or: uvicorn src.api:app
 Optional: `python src/analysis.py` (charts), `python src/rag.py` (retrieval check + sample replies),
 `python src/llm_classifier.py` (re-run the model comparison; costs about $0.75 in API credit),
 `python src/pipeline.py` (score the cascade on the test sets),
-`python src/agent.py [opus|haiku]` (run the agent on 7 test tickets; about $0.20 with Opus, $0.01 with Haiku).
+`python src/agent.py [haiku|opus]` (run the agent on 7 test tickets; about $0.01 with Haiku, $0.20 with Opus).
 
 **Tests and lint:** `pytest` and `ruff check .` (also run by GitHub Actions on every push; no API key needed).
 

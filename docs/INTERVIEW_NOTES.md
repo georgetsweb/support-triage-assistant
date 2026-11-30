@@ -365,7 +365,10 @@ Total API spend for Session 3: about **$0.77** of the $5 budget.
 - **Best demo example:** "please change the delivery address on order 50122". The fixed workflow can't see the
   order, so its reply hedges: "if it's still Processing... if it has already shipped...". The agent looked the
   order up, saw "Processing", and gave one clear answer. That's the value of tools: real data instead of guesses.
-- **So the choice is cost vs judgment.** Both are cheap next to agent time. Default: Opus; Haiku is one argument away.
+- **So the choice is cost vs judgment.** Both are cheap next to agent time. **I chose Haiku as the default:** it
+  passed every check at about 1/30 of the cost, and a human reviews every draft anyway, which covers its weaker
+  judgment on escalation. Opus is one argument away for a team that wants more cautious escalation. With real
+  tickets, I'd decide this on measured data from shadow mode, not on 7 test tickets.
 
 ### Decisions and trade-offs
 - **Routing stays in the tested cascade.** It's deterministic, measured and almost free. The agent only handles

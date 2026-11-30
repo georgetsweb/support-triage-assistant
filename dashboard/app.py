@@ -42,7 +42,7 @@ with try_tab:
     mode = st.radio("How to handle it", ["Workflow: fixed steps", "AI agent: chooses its own tools"],
                     horizontal=True,
                     help="The agent can look up orders (try order 48213, 50122 or 47302), search the help "
-                         "articles and escalate to a human. About $0.05 per ticket.")
+                         "articles and escalate to a human. Runs on Claude Haiku, about $0.001 per ticket.")
     use_agent = mode.startswith("AI agent")
     draft = use_agent or st.checkbox("Draft a reply (about $0.01 per ticket)", value=True)
     if st.button("Process ticket", type="primary") and message.strip():

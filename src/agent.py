@@ -14,7 +14,9 @@ The agent loop (written by hand, so every step is visible and logged):
 Routing stays with the tested cascade (pipeline.classify); the agent handles the part that needs judgment.
 The agent can only read data and propose a reply. It never sends anything to a customer.
 
-Run from the project root:  python src/agent.py [opus|haiku]   (runs the demo tickets; a few cents with Opus)
+Default model: Claude Haiku 5.5. It passed every demo check at about $1 per 1,000 tickets; Opus costs ~30x more.
+
+Run from the project root:  python src/agent.py [haiku|opus]   (runs the demo tickets; about 1 cent with Haiku)
 """
 
 import csv
@@ -96,7 +98,7 @@ def search_help_articles(query):
 
 # ---------- The agent loop ----------
 
-def run_agent(message, model=llm.OPUS, save=True):
+def run_agent(message, model=llm.HAIKU, save=True):
     """Work one ticket. Returns the same fields as pipeline.process_ticket, plus the agent's steps."""
     start = time.perf_counter()
     category, confidence, classified_by, cost = pipeline.classify(message)
@@ -177,7 +179,7 @@ DEMO_TICKETS = [
 ]
 
 
-def evaluate(model=llm.OPUS):
+def evaluate(model=llm.HAIKU):
     passed, total_cost, total_seconds = 0, 0.0, 0.0
     for message, must_use, should_escalate in DEMO_TICKETS:
         t = run_agent(message, model=model, save=False)
@@ -201,4 +203,4 @@ def evaluate(model=llm.OPUS):
 
 
 if __name__ == "__main__":
-    evaluate(llm.HAIKU if sys.argv[1:] == ["haiku"] else llm.OPUS)
+    evaluate(llm.OPUS if sys.argv[1:] == ["opus"] else llm.HAIKU)
