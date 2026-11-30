@@ -83,5 +83,18 @@ def test_api_creates_stores_and_returns_tickets(fake_world):
     assert client.get("/tickets/999").status_code == 404
 
 
+def test_agent_endpoint_returns_the_steps(monkeypatch):
+    def fake_agent(message):
+        return {"id": 1, "created_at": "2026-11-30T10:00:00+00:00", "message": message, "category": "ORDER",
+                "confidence": 0.9, "classified_by": "ML model", "team": "Orders & Delivery", "reply": "Hi",
+                "sources": [], "needs_review": True, "escalated": False, "cost_usd": 0.05, "seconds": 9.0,
+                "steps": [{"tool": "lookup_order", "input": {"order_number": "48213"}, "result": "{}"}]}
+
+    monkeypatch.setattr(api.agent, "run_agent", fake_agent)
+    body = TestClient(api.app).post("/agent/tickets", json={"message": "where is order 48213"}).json()
+    assert body["steps"][0]["tool"] == "lookup_order"
+    assert body["escalated"] is False
+
+
 def test_api_rejects_empty_messages(fake_world):
     assert TestClient(api.app).post("/tickets", json={"message": ""}).status_code == 422

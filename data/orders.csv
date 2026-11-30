@@ -1,0 +1,15 @@
+order_number,status,ordered_on,shipped_on,delivery_option,destination,expected_delivery,carrier,tracking_number,items,total_eur,return_status,refund_issued_on
+47302,Delivered,2026-11-10,2026-11-11,Standard,Domestic,2026-11-16,ParcelGo,PG7730215,Winter jacket (1),89.90,,
+47718,Delivered,2026-11-03,2026-11-04,Express,Within the EU,2026-11-06,SwiftPost,SP4418820,Running shoes (1),74.50,Refunded,2026-11-20
+48213,Shipped,2026-11-20,2026-11-21,Standard,Within the EU,2026-12-02,ParcelGo,PG7781342,Wool scarf (2),39.80,,
+48530,Out for delivery,2026-11-25,2026-11-26,Express,Domestic,2026-11-30,SwiftPost,SP4490113,Desk lamp (1),45.00,,
+48876,Shipped,2026-11-12,2026-11-13,Standard,Domestic,2026-11-19,ParcelGo,PG7790587,Coffee grinder (1),59.90,,
+49104,Delivered,2026-11-14,2026-11-16,Standard,Domestic,2026-11-20,ParcelGo,PG7801266,Bed sheets (1),49.00,Received,
+49455,Cancelled,2026-11-18,,Standard,Domestic,,,,Backpack (1),64.00,,2026-11-19
+50122,Processing,2026-11-29,,Standard,Domestic,,,,Headphones (1),129.00,,
+50347,Processing,2026-11-30,,Express,Within the EU,,,,Phone case (2); Charger (1),42.70,,
+50981,Delivered,2026-11-02,2026-11-03,Pickup point,Domestic,2026-11-06,ParcelGo,PG7712039,Yoga mat (1),29.90,,
+51263,Shipped,2026-11-24,2026-11-25,Standard,Rest of the world,2026-12-14,GlobalShip,GS1290584,Sneakers (1),95.00,,
+51877,Delivered,2026-11-05,2026-11-06,Standard,Domestic,2026-11-11,ParcelGo,PG7724471,Dress (1),69.00,In transit,
+52044,Delivered,2026-10-28,2026-10-29,Express,Domestic,2026-10-30,SwiftPost,SP4401957,Smartwatch (1),199.00,,
+52391,Shipped,2026-11-27,2026-11-27,Express,Within the EU,2026-12-01,SwiftPost,SP4503348,Board game (1),34.90,,

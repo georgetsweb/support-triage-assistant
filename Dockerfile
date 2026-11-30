@@ -13,7 +13,7 @@ RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/wh
 COPY src/ src/
 COPY dashboard/ dashboard/
 COPY data/kb/ data/kb/
-COPY data/messy_tickets.csv data/predictions.csv data/
+COPY data/messy_tickets.csv data/predictions.csv data/orders.csv data/
 COPY docs/img/confusion_matrix.png docs/img/
 
 # Build everything the app needs inside the image: the database, the trained model, the embedding model.

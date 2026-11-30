@@ -13,6 +13,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import agent  # noqa: E402
 import classifier  # noqa: E402
 import pipeline  # noqa: E402
 
@@ -39,6 +40,15 @@ class TicketOut(BaseModel):
     seconds: float
 
 
+class AgentTicketIn(BaseModel):
+    message: str = Field(min_length=3, max_length=5000, examples=["where is my order 48213?? its been a week"])
+
+
+class AgentTicketOut(TicketOut):
+    escalated: bool
+    steps: list[dict]  # every tool the agent called, in order, with its input and (shortened) result
+
+
 @app.get("/health")
 def health():
     return {"status": "ok"}
@@ -48,6 +58,13 @@ def health():
 def create_ticket(ticket: TicketIn):
     """Classify the ticket, route it to a team, draft a reply, and store the result."""
     return pipeline.process_ticket(ticket.message, draft=ticket.draft_reply)
+
+
+@app.post("/agent/tickets", response_model=AgentTicketOut, status_code=201)
+def create_ticket_with_agent(ticket: AgentTicketIn):
+    """Route with the cascade, then let the AI agent look up the order, search the help articles,
+    escalate if needed, and draft a reply. Stored like any other ticket."""
+    return agent.run_agent(ticket.message)
 
 
 def query(sql, params=()):

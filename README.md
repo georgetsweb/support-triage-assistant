@@ -32,6 +32,12 @@ ticket ──> ML model ──(confident?)──yes──> category ──> team
 
 Available as a REST API (`POST /tickets`) and a Streamlit dashboard.
 
+**AI agent mode** (`POST /agent/tickets`, or the switch in the dashboard). Routing stays the same, but instead of
+fixed steps Claude chooses its own tools: look up the order (14 synthetic orders), search the help articles,
+escalate to a human, and submit a cited reply. On 7 test tickets it picked the right tools every time with
+Claude Haiku 5.5 (about $1 per 1,000 tickets); Claude Opus 5.5 costs about $31 per 1,000 and was more careful about
+escalating. Every step is logged, the tools are read-only, and nothing is sent to a customer.
+
 ## Results
 
 Tested on 200 clean tickets from the dataset and 44 hand-written messy ones (typos, slang, two issues in one):
@@ -83,7 +89,8 @@ streamlit run dashboard/app.py # or: uvicorn src.api:app
 
 Optional: `python src/analysis.py` (charts), `python src/rag.py` (retrieval check + sample replies),
 `python src/llm_classifier.py` (re-run the model comparison; costs about $0.75 in API credit),
-`python src/pipeline.py` (score the cascade on the test sets).
+`python src/pipeline.py` (score the cascade on the test sets),
+`python src/agent.py [opus|haiku]` (run the agent on 7 test tickets; about $0.20 with Opus, $0.01 with Haiku).
 
 **Tests and lint:** `pytest` and `ruff check .` (also run by GitHub Actions on every push; no API key needed).
 
@@ -113,6 +120,7 @@ curl -X POST http://localhost:5678/webhook/new-ticket -H "Content-Type: applicat
 | `src/rag.py` | Embeddings, retrieval and cited reply drafts |
 | `src/llm_classifier.py` | Classification with Claude Opus, Haiku and a local model; the comparison |
 | `src/pipeline.py` | Classify -> route -> draft -> store |
+| `src/agent.py` | AI agent: Claude picks the tools (order lookup, help search, escalation) |
 | `src/api.py` | FastAPI app |
 | `dashboard/app.py` | Streamlit dashboard |
 | `n8n/` | The same workflow in n8n (low-code), calling the API |
@@ -123,7 +131,7 @@ curl -X POST http://localhost:5678/webhook/new-ticket -H "Content-Type: applicat
 
 [Bitext customer support dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset):
 26,872 synthetic customer messages, 11 categories, 27 intents. The help articles and messy test tickets were
-written for this project. No real customer data is used.
+written for this project, and so are the 14 orders in `data/orders.csv`. No real customer data is used.
 
 ## Stack
 
